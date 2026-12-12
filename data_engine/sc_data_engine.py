@@ -1128,6 +1128,61 @@ def _new_player(item: dict) -> dict:
     return entry
 
 
+def _keep_missing_players(entry: dict, previous: dict[str, dict]) -> list[str]:
+    """Conserva i giocatori spariti da una rosa letta molto piu' corta.
+
+    PlayBasket a volte restituisce un elenco ridotto (13 atleti al posto di 23):
+    in quel caso i giocatori gia' acquisiti, con le loro gare, restano nella
+    rosa e l'entry lo dichiara nel campo ``reason``. Variazioni fisiologiche
+    (1-2 atleti) vengono accettate senza forzature.
+    """
+    roster = entry.get("roster") or []
+    if len(previous) < 5 or len(roster) >= len(previous) * 0.7:
+        return []
+    present = {norm_name(p.get("name")) for p in roster}
+    missing = [p for key, p in previous.items() if key not in present]
+    if not missing:
+        return []
+    for player in missing:
+        roster.append(copy.deepcopy(player))
+    roster.sort(key=lambda p: (p.get("name") or "").casefold())
+    return [p.get("name") or "?" for p in missing]
+
+
+def _merge_previous_details(roster: list[dict], previous: dict[str, dict]) -> None:
+    """Completa i game log con i dettagli gia' acquisiti, senza sovrascrivere.
+
+    Se una fonte di box (Lega Basket, LNP) risponde in modo parziale, i campi
+    nuovi mancanti (minuti, rimbalzi, assist...) vengono ripresi dall'output
+    precedente per la stessa data. I valori appena letti hanno sempre la
+    precedenza; non viene aggiunta alcuna gara che il game log non contenga.
+    """
+    if not previous:
+        return
+    for player in roster:
+        old = previous.get(norm_name(player.get("name")))
+        if not old:
+            continue
+        old_rows = {r.get("date"): r for r in (old.get("log") or []) if r.get("date")}
+        if not old_rows:
+            continue
+        filled = False
+        for row in player.get("log") or []:
+            prev_row = old_rows.get(row.get("date"))
+            if not prev_row:
+                continue
+            for key, value in prev_row.items():
+                if key == "date" or value is None:
+                    continue
+                if row.get(key) is None:
+                    row[key] = value
+                    filled = True
+        if filled:
+            if not player.get("box_source"):
+                player["box_source"] = old.get("box_source")
+            _aggregate(player)
+
+
 def _lba_id(url: str) -> Optional[int]:
     hit = re.search(r"/game/(\d+)", url or "")
     return int(hit.group(1)) if hit else None
@@ -1245,6 +1300,11 @@ def _enrich_with_lba(comp_id: str, entry: dict, lcfg: dict, policy: dict, errors
     if kept:
         write_json(_lba_seen_path(), sorted(set(read_json(_lba_seen_path(), [])) | kept))
     if not boxes:
+        if any(r.get("minutes") is not None for p in entry.get("roster") or [] for r in p.get("log") or []):
+            errors.append({
+                "competition_id": comp_id, "phase": "players_lba", "url": LBA_GAMES_SITEMAP,
+                "message": "nessun box letto da Lega Basket: mantenuti i dettagli gia' acquisiti",
+            })
         return
     entry["box_source"] = "LEGA_BASKET"
     by_player: dict[str, list[dict]] = {}
@@ -1865,6 +1925,19 @@ def collect_players(config: dict, policy: dict, errors: list[dict], only: Option
                     _aggregate(player)
                 entry["roster"].append(player)
             entry["roster"].sort(key=lambda p: (p.get("name") or "").casefold())
+            kept_missing = _keep_missing_players(entry, prev_players)
+            if kept_missing:
+                entry["reason"] = (
+                    f"rosa letta parziale su PlayBasket ({len(entry['roster']) - len(kept_missing)} "
+                    f"di {len(prev_players)} atleti): mantenuti i dati gia' acquisiti"
+                )
+                log.warning("%s: %s", entry["team_id"], entry["reason"])
+            # Rete di sicurezza: se una fonte di box (Lega Basket/LNP) risponde
+            # in modo parziale o non raggiungibile, i dettagli gia' acquisiti
+            # (minuti, rimbalzi, assist, falli...) restano nel game log per le
+            # gare ancora presenti. Non si inventa nulla: si completa solo cio'
+            # che la nuova lettura ha lasciato vuoto.
+            _merge_previous_details(entry["roster"], prev_players)
             if pcfg.get("lba"):
                 _enrich_with_lba(comp_id, entry, pcfg["lba"], policy, errors)
                 time.sleep(delay)

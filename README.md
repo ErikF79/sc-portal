@@ -52,13 +52,20 @@ UPDATE_PLAYERS_LOCAL.bat
 
 Lo script `scripts/update-players-local.ps1` fa `git pull`, esegue `--players-only`, verifica che i dati non siano degradati, committa e pusha solo `data_engine/output/sc_portal_data.json` (log in `data_engine/logs/update_players_local.log`).
 
-Per automatizzarlo ogni giorno alle 04:00 con Task Scheduler:
+Per automatizzarlo ogni giorno il task **"SC Portal - Players"** è già registrato (ore 20:00, `StartWhenAvailable` se il PC era spento):
 
-```
-schtasks /Create /TN "SC Portal - Players" /SC DAILY /ST 04:00 /TR "\"C:\HK Studio\Develop\Python\SC Portal\UPDATE_PLAYERS_LOCAL.bat\""
+```powershell
+$repo = 'C:\HK Studio\Develop\Python\SC Portal'
+Register-ScheduledTask -TaskName 'SC Portal - Players' -Force `
+  -Action (New-ScheduledTaskAction -Execute 'powershell.exe' -WorkingDirectory $repo `
+    -Argument ('-NoProfile -ExecutionPolicy Bypass -File "{0}\scripts\update-players-local.ps1"' -f $repo)) `
+  -Trigger (New-ScheduledTaskTrigger -Daily -At '20:00') `
+  -Settings (New-ScheduledTaskSettingsSet -StartWhenAvailable -ExecutionTimeLimit (New-TimeSpan -Hours 1))
 ```
 
-Il PC deve essere acceso e connesso: se è spento il task salta e i dati restano marcati come non aggiornati.
+Va invocato direttamente lo script `.ps1`, **non** `UPDATE_PLAYERS_LOCAL.bat`: il `pause` finale del `.bat` blocca l'esecuzione non interattiva. Controllo esito: `Get-ScheduledTaskInfo -TaskName 'SC Portal - Players'` (`LastTaskResult` 0 = ok) e log in `data_engine/logs/update_players_local.log`.
+
+Il PC deve essere acceso e connesso: se resta spento per più di 36 ore i dati vengono marcati "non aggiornato".
 
 ## Statistiche giocatori
 
