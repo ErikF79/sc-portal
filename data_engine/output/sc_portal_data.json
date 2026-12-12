@@ -3,51 +3,9 @@
   "errors": [
     {
       "competition_id": "basket_a1_2026_27",
-      "message": "Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1",
-      "phase": "players",
-      "url": "https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1"
-    },
-    {
-      "competition_id": "basket_a2_2026_27",
-      "message": "Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=L2&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=L2&season=2027&mod=tm&lg=1",
-      "phase": "players",
-      "url": "https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=L2&season=2027&mod=tm&lg=1"
-    },
-    {
-      "competition_id": "fvg_u19g_2026_27_g1",
-      "message": "Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U19G&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U19G&season=2027&mod=tm&lg=1",
-      "phase": "players",
-      "url": "https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U19G&season=2027&mod=tm&lg=1"
-    },
-    {
-      "competition_id": "fvg_u19s_2026_27_gots",
-      "message": "Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lp=TS&lc=U19&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lp=TS&lc=U19&season=2027&mod=tm&lg=1",
-      "phase": "players",
-      "url": "https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lp=TS&lc=U19&season=2027&mod=tm&lg=1"
-    },
-    {
-      "competition_id": "fvg_u15g_2026_27",
-      "message": "Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U15G&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U15G&season=2027&mod=tm&lg=1",
-      "phase": "players",
-      "url": "https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U15G&season=2027&mod=tm&lg=1"
-    },
-    {
-      "competition_id": "fvg_pm_2026_27_gots",
-      "message": "Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=DR2&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=DR2&season=2027&mod=tm&lg=1",
-      "phase": "players",
-      "url": "https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=DR2&season=2027&mod=tm&lg=1"
-    },
-    {
-      "competition_id": "fvg_cfem_2026_27",
-      "message": "Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=F&lr=FR&lc=C%2FF&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=F&lr=FR&lc=C%2FF&season=2027&mod=tm&lg=1",
-      "phase": "players",
-      "url": "https://www.playbasket.it/friuli/league.php?lt=2&lf=F&lr=FR&lc=C%2FF&season=2027&mod=tm&lg=1"
-    },
-    {
-      "competition_id": "serieb_interr_2026_27",
-      "message": "Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2",
-      "phase": "players",
-      "url": "https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2"
+      "message": "Impossibile scaricare https://www.legabasket.it/games.xml: HTTPSConnectionPool(host='www.legabasket.it', port=443): Read timed out. (read timeout=60)",
+      "phase": "players_lba",
+      "url": "https://www.legabasket.it/games.xml"
     }
   ],
   "generated_at": "2026-12-12T17:43:56.299299+00:00",
@@ -7454,11 +7412,11 @@
   ],
   "parser": "regex",
   "players": {
-    "generated_at": "2026-12-12T17:43:39.371482+00:00",
+    "generated_at": "2026-12-12T20:00:05.661724+01:00",
     "teams": {
       "carpediemBaskin": {
         "box_source": null,
-        "checked_at": "2026-12-12T17:43:56.299037+00:00",
+        "checked_at": "2026-12-12T20:07:19.508310+01:00",
         "club": "CarpeDiem Baskin",
         "competition_id": "baskin_carpediem_2026_27",
         "competition_name": "Baskin CarpeDiem",
@@ -7476,14 +7434,14 @@
       "cividale": {
         "box_source": "LNP",
         "box_source_url": "https://www.legapallacanestro.com/serie-a2/ueb-gesteco-cividale",
-        "checked_at": "2026-12-12T17:43:41.628184+00:00",
+        "checked_at": "2026-12-12T20:03:28.686430+01:00",
         "club": "Gesteco Cividale",
         "club_name": "UEB Cividale",
         "competition_id": "basket_a2_2026_27",
         "competition_name": "Serie A2",
-        "generated_at": "2026-12-12T11:14:22.746173+01:00",
-        "last_success": "2026-12-12T11:14:22.746173+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=L2&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=L2&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-12T20:03:30.437072+01:00",
+        "last_success": "2026-12-12T20:03:30.437072+01:00",
+        "reason": null,
         "roster": [
           {
             "age": 35,
@@ -11132,14 +11090,14 @@
       },
       "dinamo": {
         "box_source": null,
-        "checked_at": "2026-12-12T17:43:54.211412+00:00",
+        "checked_at": "2026-12-12T20:06:55.160015+01:00",
         "club": "Dinamo Gorizia",
         "club_name": "Dinamo Gorizia",
         "competition_id": "serieb_interr_2026_27",
         "competition_name": "Serie B Interregionale",
-        "generated_at": "2026-12-12T11:18:02.233150+01:00",
-        "last_success": "2026-12-12T11:18:02.233150+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-12T20:07:08.655630+01:00",
+        "last_success": "2026-12-12T20:07:08.655630+01:00",
+        "reason": null,
         "roster": [
           {
             "age": null,
@@ -12333,14 +12291,14 @@
       },
       "falconB": {
         "box_source": null,
-        "checked_at": "2026-12-12T17:43:54.211045+00:00",
+        "checked_at": "2026-12-12T20:06:55.158999+01:00",
         "club": "Falconstar Monfalcone",
         "club_name": "Falconstar Monfalcone",
         "competition_id": "serieb_interr_2026_27",
         "competition_name": "Serie B Interregionale",
-        "generated_at": "2026-12-12T11:17:50.414096+01:00",
-        "last_success": "2026-12-12T11:17:50.414096+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-12T20:06:56.889184+01:00",
+        "last_success": "2026-12-12T20:06:56.889184+01:00",
+        "reason": null,
         "roster": [
           {
             "age": 29,
@@ -13590,14 +13548,14 @@
       },
       "falconU19G": {
         "box_source": null,
-        "checked_at": "2026-12-12T17:43:43.722318+00:00",
+        "checked_at": "2026-12-12T20:06:05.122998+01:00",
         "club": "Falconstar Monfalcone",
         "club_name": "Falconstar Monfalcone",
         "competition_id": "fvg_u19g_2026_27_g1",
         "competition_name": "U19 Gold (FVG)",
-        "generated_at": "2026-12-12T11:16:59.155928+01:00",
-        "last_success": "2026-12-12T11:16:59.155928+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U19G&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U19G&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-12T20:06:06.723812+01:00",
+        "last_success": "2026-12-12T20:06:06.723812+01:00",
+        "reason": null,
         "roster": [
           {
             "age": null,
@@ -14734,14 +14692,14 @@
       },
       "falconU19S": {
         "box_source": null,
-        "checked_at": "2026-12-12T17:43:45.812287+00:00",
+        "checked_at": "2026-12-12T20:06:16.975610+01:00",
         "club": "Falconstar Monfalcone",
         "club_name": "Falconstar Monfalcone sq.B",
         "competition_id": "fvg_u19s_2026_27_gots",
         "competition_name": "U19 Silver (GO/TS/UD)",
-        "generated_at": "2026-12-12T11:17:10.949677+01:00",
-        "last_success": "2026-12-12T11:17:10.949677+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lp=TS&lc=U19&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lp=TS&lc=U19&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-12T20:06:18.540403+01:00",
+        "last_success": "2026-12-12T20:06:18.540403+01:00",
+        "reason": null,
         "roster": [
           {
             "age": null,
@@ -15568,13 +15526,13 @@
       },
       "gradiscaU15G": {
         "box_source": null,
-        "checked_at": "2026-12-12T17:43:47.920842+00:00",
+        "checked_at": "2026-12-12T20:06:30.281037+01:00",
         "club": "Basket Gradisca",
         "competition_id": "fvg_u15g_2026_27",
         "competition_name": "U15 Gold (FVG)",
         "generated_at": null,
         "last_success": null,
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U15G&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U15G&season=2027&mod=tm&lg=1)",
+        "reason": "competizione non ancora pubblicata su PlayBasket",
         "roster": [],
         "season_id": "2026_27",
         "source": "PLAYBASKET",
@@ -15585,14 +15543,14 @@
       },
       "isonzoCF": {
         "box_source": null,
-        "checked_at": "2026-12-12T17:43:52.118169+00:00",
+        "checked_at": "2026-12-12T20:06:43.950944+01:00",
         "club": "Nuova Basket Isonzo",
         "club_name": "Nuova Basket Isonzo",
         "competition_id": "fvg_cfem_2026_27",
         "competition_name": "Serie C Femminile (FVG)",
-        "generated_at": "2026-12-12T11:17:38.949462+01:00",
-        "last_success": "2026-12-12T11:17:38.949462+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=F&lr=FR&lc=C%2FF&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=F&lr=FR&lc=C%2FF&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-12T20:06:45.614951+01:00",
+        "last_success": "2026-12-12T20:06:45.614951+01:00",
+        "reason": null,
         "roster": [
           {
             "age": 25,
@@ -15904,14 +15862,14 @@
       },
       "isonzoDR2": {
         "box_source": null,
-        "checked_at": "2026-12-12T17:43:50.023457+00:00",
+        "checked_at": "2026-12-12T20:06:31.008711+01:00",
         "club": "Nuova Basket Isonzo",
         "club_name": "Nuova Basket Isonzo",
         "competition_id": "fvg_pm_2026_27_gots",
         "competition_name": "Divisione Regionale 2 (GO/TS)",
-        "generated_at": "2026-12-12T11:17:25.247086+01:00",
-        "last_success": "2026-12-12T11:17:25.247086+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=DR2&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=DR2&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-12T20:06:32.706811+01:00",
+        "last_success": "2026-12-12T20:06:32.706811+01:00",
+        "reason": null,
         "roster": [
           {
             "age": null,
@@ -16562,14 +16520,14 @@
       },
       "trieste": {
         "box_source": "LEGA_BASKET",
-        "checked_at": "2026-12-12T17:43:39.372442+00:00",
+        "checked_at": "2026-12-12T20:00:05.664007+01:00",
         "club": "Pallacanestro Trieste",
         "club_name": "Pall2004 Trieste",
         "competition_id": "basket_a1_2026_27",
         "competition_name": "Serie A",
-        "generated_at": "2026-12-12T11:12:30.133493+01:00",
-        "last_success": "2026-12-12T11:12:30.133493+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-12T20:00:07.501468+01:00",
+        "last_success": "2026-12-12T20:00:07.501468+01:00",
+        "reason": "rosa letta parziale su PlayBasket (13 di 23 atleti): mantenuti i dati gia' acquisiti",
         "roster": [
           {
             "age": null,
@@ -16885,31 +16843,8 @@
             "age": 18,
             "birth_year": 2008,
             "box_source": "LEGA_BASKET",
-            "games": 3,
+            "games": 2,
             "log": [
-              {
-                "assists": 0,
-                "blocks": 0,
-                "date": "2026-11-27",
-                "def_rebounds": 1,
-                "fg": "2/2",
-                "fouls_drawn": 3,
-                "ft": "1/2",
-                "home": true,
-                "minutes": 24,
-                "number": 18,
-                "off_rebounds": 2,
-                "opponent": "Dolomiti Energia Trentino",
-                "plus_minus": 2,
-                "points": 8,
-                "rebounds": 3,
-                "result": null,
-                "score": null,
-                "steals": 1,
-                "three": "1/2",
-                "turnovers": 1,
-                "value": 10
-              },
               {
                 "assists": 1,
                 "blocks": 1,
@@ -16959,8 +16894,8 @@
             ],
             "name": "Bregant Lorenzo",
             "player_id": "pb_177141",
-            "points": 26,
-            "ppg": 8.7,
+            "points": 18,
+            "ppg": 9.0,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=177141&mod=hs&action=view&eid=5",
             "role": "AP",
             "roster_points": null,
@@ -17522,31 +17457,8 @@
             "age": 19,
             "birth_year": 2007,
             "box_source": "LEGA_BASKET",
-            "games": 3,
+            "games": 2,
             "log": [
-              {
-                "assists": 2,
-                "blocks": 2,
-                "date": "2026-11-27",
-                "def_rebounds": 1,
-                "fg": "6/12",
-                "fouls_drawn": 4,
-                "ft": "2/4",
-                "home": true,
-                "minutes": 31,
-                "number": 10,
-                "off_rebounds": 0,
-                "opponent": "Dolomiti Energia Trentino",
-                "plus_minus": 7,
-                "points": 20,
-                "rebounds": 1,
-                "result": null,
-                "score": null,
-                "steals": 3,
-                "three": "2/5",
-                "turnovers": 1,
-                "value": 15
-              },
               {
                 "assists": 3,
                 "blocks": 0,
@@ -17596,13 +17508,13 @@
             ],
             "name": "Cossutta Mattia",
             "player_id": "pb_149236",
-            "points": 28,
-            "ppg": 9.3,
+            "points": 8,
+            "ppg": 4.0,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=149236&mod=hs&action=view&eid=5",
             "role": "AP",
             "roster_points": null,
             "roster_ppg": null,
-            "top": 20
+            "top": 6
           },
           {
             "age": null,
@@ -18733,31 +18645,8 @@
             "age": 19,
             "birth_year": 2007,
             "box_source": "LEGA_BASKET",
-            "games": 3,
+            "games": 2,
             "log": [
-              {
-                "assists": 3,
-                "blocks": 1,
-                "date": "2026-11-27",
-                "def_rebounds": 4,
-                "fg": "3/6",
-                "fouls_drawn": 2,
-                "ft": "1/2",
-                "home": true,
-                "minutes": 22,
-                "number": 16,
-                "off_rebounds": 1,
-                "opponent": "Dolomiti Energia Trentino",
-                "plus_minus": 6,
-                "points": 10,
-                "rebounds": 5,
-                "result": null,
-                "score": null,
-                "steals": 1,
-                "three": "1/4",
-                "turnovers": 2,
-                "value": 6
-              },
               {
                 "assists": 3,
                 "blocks": 1,
@@ -18807,8 +18696,8 @@
             ],
             "name": "Martucci Emanuele",
             "player_id": "pb_150659",
-            "points": 48,
-            "ppg": 16.0,
+            "points": 38,
+            "ppg": 19.0,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=150659&mod=hs&action=view&eid=5",
             "role": "AP",
             "roster_points": null,
@@ -19870,14 +19759,14 @@
       },
       "udine": {
         "box_source": "LEGA_BASKET",
-        "checked_at": "2026-12-12T17:43:39.376176+00:00",
+        "checked_at": "2026-12-12T20:00:05.666040+01:00",
         "club": "APU Udine",
         "club_name": "Pallacanestro Udinese",
         "competition_id": "basket_a1_2026_27",
         "competition_name": "Serie A",
-        "generated_at": "2026-12-12T11:13:21.798148+01:00",
-        "last_success": "2026-12-12T11:13:21.798148+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-12T20:02:37.499090+01:00",
+        "last_success": "2026-12-12T20:02:37.499090+01:00",
+        "reason": "rosa letta parziale su PlayBasket (16 di 25 atleti): mantenuti i dati gia' acquisiti",
         "roster": [
           {
             "age": 36,
@@ -20472,7 +20361,7 @@
                 "off_rebounds": 1,
                 "opponent": "Scaligera Verona",
                 "plus_minus": -4,
-                "points": 19,
+                "points": 17,
                 "rebounds": 2,
                 "result": "L",
                 "score": "97-89",
@@ -20507,13 +20396,13 @@
             ],
             "name": "Bucarelli Lorenzo",
             "player_id": "pb_45332",
-            "points": 63,
-            "ppg": 6.3,
+            "points": 61,
+            "ppg": 6.1,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=4240&subj=1&season=2027&obj=45332&action=view&eid=5",
             "role": "G",
             "roster_points": 61,
             "roster_ppg": 6.1,
-            "top": 19
+            "top": 17
           },
           {
             "age": 25,
@@ -20719,7 +20608,7 @@
                 "off_rebounds": 2,
                 "opponent": "Scaligera Verona",
                 "plus_minus": -11,
-                "points": 10,
+                "points": 12,
                 "rebounds": 4,
                 "result": "L",
                 "score": "97-89",
@@ -20754,8 +20643,8 @@
             ],
             "name": "Calzavara Andrea",
             "player_id": "pb_95516",
-            "points": 109,
-            "ppg": 10.9,
+            "points": 111,
+            "ppg": 11.1,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=4240&subj=1&season=2027&obj=95516&action=view&eid=5",
             "role": "G",
             "roster_points": 111,
@@ -24693,7 +24582,7 @@
     "new_matches": 0,
     "pages_completed": 182,
     "pages_requested": 182,
-    "players_games": 854,
+    "players_games": 851,
     "players_roster": 151,
     "players_stale": 0,
     "players_teams": 11,
