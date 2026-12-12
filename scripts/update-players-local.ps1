@@ -20,6 +20,20 @@ function Write-Log([string]$Message) {
     Add-Content -Path $logPath -Value $line -Encoding UTF8
 }
 
+# Esegue un comando nativo (git/py) senza che l'output su stderr venga
+# interpretato come errore terminante da PowerShell 5.1.
+function Invoke-Logged {
+    param([scriptblock]$Command)
+    $previous = $ErrorActionPreference
+    $ErrorActionPreference = 'Continue'
+    try {
+        & $Command 2>&1 | ForEach-Object { Write-Log ([string]$_) }
+        return $LASTEXITCODE
+    } finally {
+        $ErrorActionPreference = $previous
+    }
+}
+
 $out = Join-Path $repo 'data_engine\output\sc_portal_data.json'
 
 function Get-Summary {
@@ -33,20 +47,20 @@ $gamesBefore = if ($summaryBefore) { [int]$summaryBefore.players_games } else { 
 Write-Log "Avvio aggiornamento giocatori (gare con statistiche attuali: $gamesBefore)"
 
 Write-Log 'Allineamento con il repository remoto...'
-git pull --ff-only 2>&1 | ForEach-Object { Write-Log $_ }
-if ($LASTEXITCODE -ne 0) {
+$pullCode = Invoke-Logged { git pull --ff-only }
+if ($pullCode -ne 0) {
     Write-Log 'git pull fallito: aggiornamento annullato.'
     exit 1
 }
 
 Write-Log 'Esecuzione data engine (--players-only)...'
 if (Get-Command py -ErrorAction SilentlyContinue) {
-    & py -3 data_engine\sc_data_engine.py --players-only 2>&1 | ForEach-Object { Write-Log $_ }
+    $engineCode = Invoke-Logged { & py -3 data_engine\sc_data_engine.py --players-only }
 } else {
-    & python data_engine\sc_data_engine.py --players-only 2>&1 | ForEach-Object { Write-Log $_ }
+    $engineCode = Invoke-Logged { & python data_engine\sc_data_engine.py --players-only }
 }
-if ($LASTEXITCODE -ne 0) {
-    Write-Log "Engine terminato con codice ${LASTEXITCODE}: nessun commit."
+if ($engineCode -ne 0) {
+    Write-Log "Engine terminato con codice ${engineCode}: nessun commit."
     exit 1
 }
 
@@ -72,13 +86,13 @@ if (-not $changed) {
 
 $message = 'data: players update {0}' -f (Get-Date -Format 'yyyy-MM-ddTHH:mmZ')
 git add data_engine/output/sc_portal_data.json
-git commit -m $message 2>&1 | ForEach-Object { Write-Log $_ }
-if ($LASTEXITCODE -ne 0) {
+$commitCode = Invoke-Logged { git commit -m $message }
+if ($commitCode -ne 0) {
     Write-Log 'Commit fallito.'
     exit 1
 }
-git push 2>&1 | ForEach-Object { Write-Log $_ }
-if ($LASTEXITCODE -ne 0) {
+$pushCode = Invoke-Logged { git push }
+if ($pushCode -ne 0) {
     Write-Log 'Push fallito.'
     exit 1
 }

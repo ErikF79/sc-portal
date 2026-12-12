@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "request_policy": {"sequential": true, "delay_seconds": 0.5, "max_retries": 1},
+  "request_policy": {"sequential": true, "delay_seconds": 0.5, "max_retries": 1, "players_freshness_hours": 36},
   "competitions": [
     {
       "competition_id": "basket_a1_2026_27", "season_id": "2026_27", "provider": "FIP", "enabled": true,
@@ -127,7 +127,7 @@
       },
       "tracked_teams": [
         {"team_id":"falconB","canonical_name":"Falconstar Monfalcone","aliases":["FALCONSTAR BASKET","FALCONSTAR"]},
-        {"team_id":"dinamo","canonical_name":"Dinamo Gorizia","aliases":["DINAMO GORIZIA"]}
+        {"team_id":"dinamo","canonical_name":"Dinamo Gorizia","aliases":["DINAMO GORIZIA","DINAMICA - GORIZIA","DINAMICA"]}
       ]
     },
     {

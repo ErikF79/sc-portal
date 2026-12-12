@@ -43,7 +43,7 @@ py data_engine/sc_data_engine.py --players-only
 ### Aggiornamento automatico
 
 - **GitHub Actions** (`.github/workflows/update-data.yml`) gira ogni giorno alle 03:00 UTC (≈04:00 italiane) e aggiorna calendari, risultati e classifiche.
-- Dal 18/11/2025 **PlayBasket risponde `403 Forbidden` agli IP di GitHub Actions**: la CI non riesce più a leggere rose e game log. Il motore non svuota più le statistiche: conserva l'ultimo dato buono e lo marca `stale` (in app compare "⚠ non aggiornato" con l'ultima data valida). La CI inoltre rifiuta di pubblicare un file con rose azzerate o con oltre metà delle gare individuali perse.
+- Dal 18/11/2025 **PlayBasket risponde `403 Forbidden` agli IP di GitHub Actions**: la CI non riesce più a leggere rose e game log. Il motore non svuota più le statistiche: conserva l'ultimo dato buono e lo marca `stale` (in app compare "⚠ non aggiornato" con l'ultima data valida) **solo se ha più di 36 ore**. Un blocco della CI su dati aggiornati di recente dal PC locale non produce falsi avvisi: il dato resta valido, l'errore viene comunque registrato in `errors`. La CI inoltre rifiuta di pubblicare un file con rose azzerate o con oltre metà delle gare individuali perse.
 - Per riportare i dati PlayBasket aggiornati si esegue da un PC di casa (dove il sito risponde regolarmente):
 
 ```

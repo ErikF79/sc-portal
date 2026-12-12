@@ -76,6 +76,19 @@ def now() -> str:
     return datetime.now().astimezone().isoformat()
 
 
+def hours_since(timestamp: Any) -> Optional[float]:
+    """Ore trascorse da un timestamp ISO; ``None`` se assente o illeggibile."""
+    if not timestamp:
+        return None
+    try:
+        value = datetime.fromisoformat(str(timestamp).strip().replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if value.tzinfo is None:
+        value = value.astimezone()
+    return (datetime.now().astimezone() - value).total_seconds() / 3600.0
+
+
 def safe_name(value: Any) -> str:
     return re.sub(r"[^A-Za-z0-9_.-]+", "_", str(value)).strip("_")
 
@@ -1677,11 +1690,26 @@ def collect_players(config: dict, policy: dict, errors: list[dict], only: Option
 
     ``previous`` sono le squadre dell'ultimo output pubblicato: se una fonte
     non risponde (403, timeout, manutenzione) l'entry precedente viene
-    conservata e marcata ``stale`` invece di essere svuotata.
+    conservata invece di essere svuotata. Viene marcata ``stale`` solo se i
+    dati hanno piu' di ``players_freshness_hours`` ore (default 36): cosi' un
+    blocco della CI non degrada dati aggiornati di recente dal PC locale.
     """
     delay = float(policy.get("delay_seconds", 0.5))
     retries = int(policy.get("max_retries", 1)) + 1
+    freshness_hours = float(policy.get("players_freshness_hours", 36))
     payload: dict[str, Any] = {"generated_at": now(), "teams": {}}
+    recent: set[str] = set()
+
+    def _degrade(entry: dict, reason: str) -> None:
+        """Conserva i dati gia' presenti senza marcarli 'stale' se recenti."""
+        entry["status"] = "ok"
+        if entry.get("team_id") in recent:
+            entry["stale"] = False
+            entry["reason"] = f"{reason}; dati recenti conservati"
+        else:
+            entry["stale"] = True
+            entry["reason"] = reason
+
     for comp in config.get("competitions", []):
         if not comp.get("enabled", True):
             continue
@@ -1720,8 +1748,14 @@ def collect_players(config: dict, policy: dict, errors: list[dict], only: Option
                 # Ultimo dato buono: resta in linea finche' un aggiornamento
                 # riuscito non lo sostituisce (fonte 403/timeout/manutenzione).
                 entry = copy.deepcopy(prev)
-                entry["stale"] = True
+                age = hours_since(prev.get("last_success") or prev.get("generated_at"))
+                fresh = age is not None and age <= freshness_hours
+                entry["stale"] = not fresh
                 entry["checked_at"] = now()
+                if fresh:
+                    entry["reason"] = None
+                    entry["status"] = "ok"
+                    recent.add(t["team_id"])
                 if not entry.get("last_success"):
                     entry["last_success"] = prev.get("generated_at")
             else:
@@ -1756,9 +1790,7 @@ def collect_players(config: dict, policy: dict, errors: list[dict], only: Option
             for t in tracked:
                 entry = payload["teams"][t["team_id"]]
                 if entry.get("roster"):
-                    entry["status"] = "ok"
-                    entry["stale"] = True
-                    entry["reason"] = f"fonte non raggiungibile ({exc}); dati dell'ultimo aggiornamento riuscito"
+                    _degrade(entry, f"fonte non raggiungibile ({exc}); dati dell'ultimo aggiornamento riuscito")
                 else:
                     entry["reason"] = f"fonte non raggiungibile ({exc})"
             time.sleep(delay)
@@ -1777,8 +1809,7 @@ def collect_players(config: dict, policy: dict, errors: list[dict], only: Option
                     if not published else "squadra non presente nell'elenco PlayBasket"
                 )
                 if entry.get("roster"):
-                    entry["status"] = "ok"
-                    entry["stale"] = True
+                    _degrade(entry, entry["reason"])
                 log.warning("%s: %s", tid, entry["reason"])
                 continue
             entry["club_name"] = match["club"]
@@ -1789,9 +1820,7 @@ def collect_players(config: dict, policy: dict, errors: list[dict], only: Option
             except Exception as exc:  # noqa: BLE001
                 errors.append({"competition_id": comp_id, "phase": "players", "url": match["roster_url"], "message": str(exc)})
                 if entry.get("roster"):
-                    entry["status"] = "ok"
-                    entry["stale"] = True
-                    entry["reason"] = f"rosa non aggiornata ({exc}); dati precedenti conservati"
+                    _degrade(entry, f"rosa non aggiornata ({exc}); dati precedenti conservati")
                 else:
                     entry["reason"] = f"rosa non recuperabile ({exc})"
                 time.sleep(delay)
@@ -1800,9 +1829,7 @@ def collect_players(config: dict, policy: dict, errors: list[dict], only: Option
             roster = parse_pb_roster(roster_html)
             if not roster:
                 if entry.get("roster"):
-                    entry["status"] = "ok"
-                    entry["stale"] = True
-                    entry["reason"] = "rosa non pubblicata su PlayBasket; dati precedenti conservati"
+                    _degrade(entry, "rosa non pubblicata su PlayBasket; dati precedenti conservati")
                 else:
                     entry["reason"] = "rosa non pubblicata su PlayBasket"
                 continue
