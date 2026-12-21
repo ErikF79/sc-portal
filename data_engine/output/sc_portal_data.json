@@ -1,55 +1,6 @@
 {
   "engine_version": "0.7 Full Season",
-  "errors": [
-    {
-      "competition_id": "basket_a1_2026_27",
-      "message": "Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1",
-      "phase": "players",
-      "url": "https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1"
-    },
-    {
-      "competition_id": "basket_a2_2026_27",
-      "message": "Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=L2&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=L2&season=2027&mod=tm&lg=1",
-      "phase": "players",
-      "url": "https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=L2&season=2027&mod=tm&lg=1"
-    },
-    {
-      "competition_id": "fvg_u19g_2026_27_g1",
-      "message": "Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U19G&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U19G&season=2027&mod=tm&lg=1",
-      "phase": "players",
-      "url": "https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U19G&season=2027&mod=tm&lg=1"
-    },
-    {
-      "competition_id": "fvg_u19s_2026_27_gots",
-      "message": "Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lp=TS&lc=U19&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lp=TS&lc=U19&season=2027&mod=tm&lg=1",
-      "phase": "players",
-      "url": "https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lp=TS&lc=U19&season=2027&mod=tm&lg=1"
-    },
-    {
-      "competition_id": "fvg_u15g_2026_27",
-      "message": "Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U15G&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U15G&season=2027&mod=tm&lg=1",
-      "phase": "players",
-      "url": "https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U15G&season=2027&mod=tm&lg=1"
-    },
-    {
-      "competition_id": "fvg_pm_2026_27_gots",
-      "message": "Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=DR2&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=DR2&season=2027&mod=tm&lg=1",
-      "phase": "players",
-      "url": "https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=DR2&season=2027&mod=tm&lg=1"
-    },
-    {
-      "competition_id": "fvg_cfem_2026_27",
-      "message": "Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=F&lr=FR&lc=C%2FF&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=F&lr=FR&lc=C%2FF&season=2027&mod=tm&lg=1",
-      "phase": "players",
-      "url": "https://www.playbasket.it/friuli/league.php?lt=2&lf=F&lr=FR&lc=C%2FF&season=2027&mod=tm&lg=1"
-    },
-    {
-      "competition_id": "serieb_interr_2026_27",
-      "message": "Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2",
-      "phase": "players",
-      "url": "https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2"
-    }
-  ],
+  "errors": [],
   "generated_at": "2026-12-21T10:04:31.915121+00:00",
   "matches": [
     {
@@ -7454,11 +7405,11 @@
   ],
   "parser": "regex",
   "players": {
-    "generated_at": "2026-12-21T10:04:15.280125+00:00",
+    "generated_at": "2026-12-21T22:22:29.127000+01:00",
     "teams": {
       "carpediemBaskin": {
         "box_source": null,
-        "checked_at": "2026-12-21T10:04:31.914867+00:00",
+        "checked_at": "2026-12-21T22:27:50.882401+01:00",
         "club": "CarpeDiem Baskin",
         "competition_id": "baskin_carpediem_2026_27",
         "competition_name": "Baskin CarpeDiem",
@@ -7476,20 +7427,20 @@
       "cividale": {
         "box_source": "LNP",
         "box_source_url": "https://www.legapallacanestro.com/serie-a2/ueb-gesteco-cividale",
-        "checked_at": "2026-12-21T10:04:17.464161+00:00",
+        "checked_at": "2026-12-21T22:23:24.782601+01:00",
         "club": "Gesteco Cividale",
         "club_name": "UEB Cividale",
         "competition_id": "basket_a2_2026_27",
         "competition_name": "Serie A2",
-        "generated_at": "2026-12-20T20:01:05.287583+01:00",
-        "last_success": "2026-12-20T20:01:05.287583+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=L2&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=L2&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-21T22:23:26.702220+01:00",
+        "last_success": "2026-12-21T22:23:26.702220+01:00",
+        "reason": null,
         "roster": [
           {
             "age": 35,
             "birth_year": 1991,
             "box_source": "LNP",
-            "games": 12,
+            "games": 13,
             "log": [
               {
                 "assists": 1,
@@ -7790,23 +7741,48 @@
                 "three": "0/2",
                 "turnovers": 1,
                 "value": -1
+              },
+              {
+                "assists": 1,
+                "blocks": 0,
+                "blocks_against": 0,
+                "box_source": "LNP",
+                "date": "2026-12-20",
+                "def_rebounds": 2,
+                "fg": "2/3",
+                "fouls": 3,
+                "fouls_drawn": 2,
+                "ft": "2/2",
+                "home": true,
+                "minutes": 20,
+                "oer": "0.6",
+                "off_rebounds": 1,
+                "opponent": "Pallacanestro Montecatini",
+                "points": 6,
+                "rebounds": 3,
+                "result": "W",
+                "score": "82-78",
+                "steals": 1,
+                "three": "0/4",
+                "turnovers": 2,
+                "value": 3
               }
             ],
             "name": "Baldi Rossi Filippo",
             "player_id": "pb_15998",
-            "points": 101,
-            "ppg": 8.4,
+            "points": 107,
+            "ppg": 8.2,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=12808&subj=1&season=2027&obj=15998&action=view&eid=5",
             "role": "C",
-            "roster_points": 101,
-            "roster_ppg": 8.4,
+            "roster_points": 107,
+            "roster_ppg": 8.2,
             "top": 15
           },
           {
             "age": 18,
             "birth_year": 2008,
             "box_source": "LNP",
-            "games": 6,
+            "games": 7,
             "log": [
               {
                 "assists": 1,
@@ -7957,23 +7933,48 @@
                 "three": "1/1",
                 "turnovers": 0,
                 "value": 4
+              },
+              {
+                "assists": 0,
+                "blocks": 0,
+                "blocks_against": 0,
+                "box_source": "LNP",
+                "date": "2026-12-20",
+                "def_rebounds": 0,
+                "fg": "0/0",
+                "fouls": 1,
+                "fouls_drawn": 1,
+                "ft": "1/2",
+                "home": true,
+                "minutes": 7,
+                "oer": "0.33",
+                "off_rebounds": 1,
+                "opponent": "Pallacanestro Montecatini",
+                "points": 1,
+                "rebounds": 1,
+                "result": "W",
+                "score": "82-78",
+                "steals": 0,
+                "three": "0/1",
+                "turnovers": 1,
+                "value": -1
               }
             ],
             "name": "Bellinaso Werther",
             "player_id": "pb_151100",
-            "points": 22,
-            "ppg": 3.7,
+            "points": 23,
+            "ppg": 3.3,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=12808&subj=1&season=2027&obj=151100&action=view&eid=5",
             "role": "G",
-            "roster_points": 22,
-            "roster_ppg": 3.7,
+            "roster_points": 23,
+            "roster_ppg": 3.3,
             "top": 11
           },
           {
             "age": 28,
             "birth_year": 1998,
             "box_source": "LNP",
-            "games": 12,
+            "games": 13,
             "log": [
               {
                 "assists": 1,
@@ -8274,23 +8275,48 @@
                 "three": "0/0",
                 "turnovers": 1,
                 "value": 23
+              },
+              {
+                "assists": 1,
+                "blocks": 0,
+                "blocks_against": 1,
+                "box_source": "LNP",
+                "date": "2026-12-20",
+                "def_rebounds": 4,
+                "fg": "4/6",
+                "fouls": 3,
+                "fouls_drawn": 2,
+                "ft": "0/0",
+                "home": true,
+                "minutes": 27,
+                "oer": "1.14",
+                "off_rebounds": 2,
+                "opponent": "Pallacanestro Montecatini",
+                "points": 8,
+                "rebounds": 6,
+                "result": "W",
+                "score": "82-78",
+                "steals": 0,
+                "three": "0/0",
+                "turnovers": 1,
+                "value": 10
               }
             ],
             "name": "Berti Matteo",
             "player_id": "pb_47564",
-            "points": 59,
-            "ppg": 4.9,
+            "points": 67,
+            "ppg": 5.2,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=12808&subj=1&season=2027&obj=47564&action=view&eid=5",
             "role": "AF",
-            "roster_points": 59,
-            "roster_ppg": 4.9,
+            "roster_points": 67,
+            "roster_ppg": 5.2,
             "top": 11
           },
           {
             "age": 18,
             "birth_year": 2008,
             "box_source": "LNP",
-            "games": 15,
+            "games": 16,
             "log": [
               {
                 "assists": 1,
@@ -8666,23 +8692,48 @@
                 "three": "1/4",
                 "turnovers": 1,
                 "value": -1
+              },
+              {
+                "assists": 1,
+                "blocks": 0,
+                "blocks_against": 0,
+                "box_source": "LNP",
+                "date": "2026-12-20",
+                "def_rebounds": 2,
+                "fg": "2/4",
+                "fouls": 1,
+                "fouls_drawn": 4,
+                "ft": "2/2",
+                "home": true,
+                "minutes": 25,
+                "oer": "1.29",
+                "off_rebounds": 1,
+                "opponent": "Pallacanestro Montecatini",
+                "points": 9,
+                "rebounds": 3,
+                "result": "W",
+                "score": "82-78",
+                "steals": 1,
+                "three": "1/2",
+                "turnovers": 0,
+                "value": 14
               }
             ],
             "name": "Bottelli Federico",
             "player_id": "pb_152883",
-            "points": 54,
-            "ppg": 3.6,
+            "points": 63,
+            "ppg": 3.9,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=12808&subj=1&season=2027&obj=152883&action=view&eid=5",
             "role": "G",
-            "roster_points": 54,
-            "roster_ppg": 3.6,
-            "top": 8
+            "roster_points": 63,
+            "roster_ppg": 3.9,
+            "top": 9
           },
           {
             "age": 29,
             "birth_year": 1997,
             "box_source": "LNP",
-            "games": 15,
+            "games": 16,
             "log": [
               {
                 "assists": 1,
@@ -9058,16 +9109,41 @@
                 "three": "2/4",
                 "turnovers": 0,
                 "value": 9
+              },
+              {
+                "assists": 1,
+                "blocks": 0,
+                "blocks_against": 0,
+                "box_source": "LNP",
+                "date": "2026-12-20",
+                "def_rebounds": 0,
+                "fg": "0/1",
+                "fouls": 1,
+                "fouls_drawn": 0,
+                "ft": "0/0",
+                "home": true,
+                "minutes": 7,
+                "oer": "0",
+                "off_rebounds": 0,
+                "opponent": "Pallacanestro Montecatini",
+                "points": 0,
+                "rebounds": 0,
+                "result": "W",
+                "score": "82-78",
+                "steals": 0,
+                "three": "0/1",
+                "turnovers": 0,
+                "value": -2
               }
             ],
             "name": "Cesana Luca",
             "player_id": "pb_41824",
             "points": 113,
-            "ppg": 7.5,
+            "ppg": 7.1,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=12808&subj=1&season=2027&obj=41824&action=view&eid=5",
             "role": "G",
             "roster_points": 113,
-            "roster_ppg": 7.5,
+            "roster_ppg": 7.1,
             "top": 20
           },
           {
@@ -9391,7 +9467,7 @@
             "age": 23,
             "birth_year": 2003,
             "box_source": "LNP",
-            "games": 14,
+            "games": 15,
             "log": [
               {
                 "assists": 0,
@@ -9742,16 +9818,41 @@
                 "three": "1/2",
                 "turnovers": 1,
                 "value": 12
+              },
+              {
+                "assists": 0,
+                "blocks": 1,
+                "blocks_against": 0,
+                "box_source": "LNP",
+                "date": "2026-12-20",
+                "def_rebounds": 4,
+                "fg": "2/4",
+                "fouls": 1,
+                "fouls_drawn": 0,
+                "ft": "0/0",
+                "home": true,
+                "minutes": 25,
+                "oer": "1",
+                "off_rebounds": 2,
+                "opponent": "Pallacanestro Montecatini",
+                "points": 7,
+                "rebounds": 6,
+                "result": "W",
+                "score": "82-78",
+                "steals": 0,
+                "three": "1/2",
+                "turnovers": 1,
+                "value": 9
               }
             ],
             "name": "Ferrari Alessandro",
             "player_id": "pb_114678",
-            "points": 147,
-            "ppg": 10.5,
+            "points": 154,
+            "ppg": 10.3,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=12808&subj=1&season=2027&obj=114678&action=view&eid=5",
             "role": "AP",
-            "roster_points": 147,
-            "roster_ppg": 10.5,
+            "roster_points": 154,
+            "roster_ppg": 10.3,
             "top": 22
           },
           {
@@ -9875,7 +9976,7 @@
             "age": 26,
             "birth_year": 2000,
             "box_source": "LNP",
-            "games": 10,
+            "games": 11,
             "log": [
               {
                 "assists": 0,
@@ -10126,16 +10227,41 @@
                 "three": "0/1",
                 "turnovers": 2,
                 "value": 9
+              },
+              {
+                "assists": 1,
+                "blocks": 0,
+                "blocks_against": 0,
+                "box_source": "LNP",
+                "date": "2026-12-20",
+                "def_rebounds": 3,
+                "fg": "5/7",
+                "fouls": 4,
+                "fouls_drawn": 3,
+                "ft": "2/4",
+                "home": true,
+                "minutes": 23,
+                "oer": "1.38",
+                "off_rebounds": 0,
+                "opponent": "Pallacanestro Montecatini",
+                "points": 18,
+                "rebounds": 3,
+                "result": "W",
+                "score": "82-78",
+                "steals": 1,
+                "three": "2/3",
+                "turnovers": 1,
+                "value": 16
               }
             ],
             "name": "Knight Sean Seneca",
             "player_id": "pb_214520",
-            "points": 94,
-            "ppg": 9.4,
+            "points": 112,
+            "ppg": 10.2,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=12808&subj=1&season=2027&obj=214520&action=view&eid=5",
             "role": "G",
-            "roster_points": 94,
-            "roster_ppg": 9.4,
+            "roster_points": 112,
+            "roster_ppg": 10.2,
             "top": 19
           },
           {
@@ -10484,7 +10610,7 @@
             "age": 32,
             "birth_year": 1994,
             "box_source": "LNP",
-            "games": 15,
+            "games": 16,
             "log": [
               {
                 "assists": 4,
@@ -10860,16 +10986,41 @@
                 "three": "1/4",
                 "turnovers": 2,
                 "value": 4
+              },
+              {
+                "assists": 6,
+                "blocks": 0,
+                "blocks_against": 0,
+                "box_source": "LNP",
+                "date": "2026-12-20",
+                "def_rebounds": 1,
+                "fg": "5/14",
+                "fouls": 1,
+                "fouls_drawn": 5,
+                "ft": "3/4",
+                "home": true,
+                "minutes": 36,
+                "oer": "0.83",
+                "off_rebounds": 2,
+                "opponent": "Pallacanestro Montecatini",
+                "points": 25,
+                "rebounds": 3,
+                "result": "W",
+                "score": "82-78",
+                "steals": 1,
+                "three": "4/9",
+                "turnovers": 5,
+                "value": 19
               }
             ],
             "name": "Redivo Lucio Guillermo",
             "player_id": "pb_143890",
-            "points": 253,
-            "ppg": 16.9,
+            "points": 278,
+            "ppg": 17.4,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=12808&subj=1&season=2027&obj=143890&action=view&eid=5",
             "role": "G",
-            "roster_points": 253,
-            "roster_ppg": 16.9,
+            "roster_points": 278,
+            "roster_ppg": 17.4,
             "top": 38
           },
           {
@@ -10892,7 +11043,7 @@
             "age": 23,
             "birth_year": 2003,
             "box_source": "LNP",
-            "games": 13,
+            "games": 14,
             "log": [
               {
                 "assists": 1,
@@ -11218,23 +11369,48 @@
                 "three": "0/0",
                 "turnovers": 1,
                 "value": 4
+              },
+              {
+                "assists": 0,
+                "blocks": 0,
+                "blocks_against": 0,
+                "box_source": "LNP",
+                "date": "2026-12-20",
+                "def_rebounds": 1,
+                "fg": "1/1",
+                "fouls": 2,
+                "fouls_drawn": 1,
+                "ft": "0/0",
+                "home": true,
+                "minutes": 7,
+                "oer": "2",
+                "off_rebounds": 0,
+                "opponent": "Pallacanestro Montecatini",
+                "points": 2,
+                "rebounds": 1,
+                "result": "W",
+                "score": "82-78",
+                "steals": 0,
+                "three": "0/0",
+                "turnovers": 0,
+                "value": 2
               }
             ],
             "name": "Tio Tiagande Willis Alex",
             "player_id": "pb_133182",
-            "points": 42,
-            "ppg": 3.2,
+            "points": 44,
+            "ppg": 3.1,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=12808&subj=1&season=2027&obj=133182&action=view&eid=5",
             "role": "AP",
-            "roster_points": 36,
-            "roster_ppg": 2.6,
+            "roster_points": 38,
+            "roster_ppg": 2.5,
             "top": 10
           },
           {
             "age": 22,
             "birth_year": 2004,
             "box_source": "LNP",
-            "games": 15,
+            "games": 16,
             "log": [
               {
                 "assists": 4,
@@ -11610,16 +11786,41 @@
                 "three": "0/2",
                 "turnovers": 4,
                 "value": 5
+              },
+              {
+                "assists": 2,
+                "blocks": 0,
+                "blocks_against": 0,
+                "box_source": "LNP",
+                "date": "2026-12-20",
+                "def_rebounds": 3,
+                "fg": "3/4",
+                "fouls": 5,
+                "fouls_drawn": 1,
+                "ft": "0/0",
+                "home": true,
+                "minutes": 23,
+                "oer": "1",
+                "off_rebounds": 1,
+                "opponent": "Pallacanestro Montecatini",
+                "points": 6,
+                "rebounds": 4,
+                "result": "W",
+                "score": "82-78",
+                "steals": 1,
+                "three": "0/1",
+                "turnovers": 1,
+                "value": 6
               }
             ],
             "name": "Vecchiola Tommaso Paolo",
             "player_id": "pb_120567",
-            "points": 121,
-            "ppg": 8.1,
+            "points": 127,
+            "ppg": 7.9,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=12808&subj=1&season=2027&obj=120567&action=view&eid=5",
             "role": "PM",
-            "roster_points": 121,
-            "roster_ppg": 8.1,
+            "roster_points": 127,
+            "roster_ppg": 7.9,
             "top": 17
           }
         ],
@@ -11632,14 +11833,14 @@
       },
       "dinamo": {
         "box_source": null,
-        "checked_at": "2026-12-21T10:04:29.860557+00:00",
+        "checked_at": "2026-12-21T22:27:26.133381+01:00",
         "club": "Dinamo Gorizia",
         "club_name": "Dinamo Gorizia",
         "competition_id": "serieb_interr_2026_27",
         "competition_name": "Serie B Interregionale",
-        "generated_at": "2026-12-20T20:05:07.097901+01:00",
-        "last_success": "2026-12-20T20:05:07.097901+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-21T22:27:40.053806+01:00",
+        "last_success": "2026-12-21T22:27:40.053806+01:00",
+        "reason": null,
         "roster": [
           {
             "age": null,
@@ -11710,7 +11911,7 @@
             "age": 19,
             "birth_year": 2007,
             "box_source": null,
-            "games": 10,
+            "games": 11,
             "log": [
               {
                 "date": "2026-10-10",
@@ -11791,16 +11992,24 @@
                 "points": 2,
                 "result": "L",
                 "score": "95-101"
+              },
+              {
+                "date": "2026-12-20",
+                "home": false,
+                "opponent": "Virtus Padova",
+                "points": 2,
+                "result": "W",
+                "score": "57-74"
               }
             ],
             "name": "Devetta Peter",
             "player_id": "pb_176270",
-            "points": 51,
-            "ppg": 5.1,
+            "points": 53,
+            "ppg": 4.8,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1201&subj=1&season=2027&obj=176270&action=view&eid=5",
             "role": "AF",
-            "roster_points": 51,
-            "roster_ppg": 5.1,
+            "roster_points": 53,
+            "roster_ppg": 4.8,
             "top": 15
           },
           {
@@ -11961,7 +12170,7 @@
             "age": 28,
             "birth_year": 1998,
             "box_source": null,
-            "games": 8,
+            "games": 9,
             "log": [
               {
                 "date": "2026-10-31",
@@ -12026,23 +12235,31 @@
                 "points": 0,
                 "result": "L",
                 "score": "95-101"
+              },
+              {
+                "date": "2026-12-20",
+                "home": false,
+                "opponent": "Virtus Padova",
+                "points": 8,
+                "result": "W",
+                "score": "57-74"
               }
             ],
             "name": "Kaba-fofana Mohamed Lamine",
             "player_id": "pb_203128",
-            "points": 117,
-            "ppg": 14.6,
+            "points": 125,
+            "ppg": 13.9,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1201&subj=1&season=2027&obj=203128&action=view&eid=5",
             "role": "AF",
-            "roster_points": 117,
-            "roster_ppg": 14.6,
+            "roster_points": 125,
+            "roster_ppg": 13.9,
             "top": 26
           },
           {
             "age": 22,
             "birth_year": 2004,
             "box_source": null,
-            "games": 12,
+            "games": 13,
             "log": [
               {
                 "date": "2026-09-27",
@@ -12139,16 +12356,24 @@
                 "points": 11,
                 "result": "L",
                 "score": "95-101"
+              },
+              {
+                "date": "2026-12-20",
+                "home": false,
+                "opponent": "Virtus Padova",
+                "points": 15,
+                "result": "W",
+                "score": "57-74"
               }
             ],
             "name": "Micalich Enrico",
             "player_id": "pb_117394",
-            "points": 121,
-            "ppg": 10.1,
+            "points": 136,
+            "ppg": 10.5,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1201&subj=1&season=2027&obj=117394&action=view&eid=5",
             "role": "AP",
-            "roster_points": 121,
-            "roster_ppg": 10.1,
+            "roster_points": 136,
+            "roster_ppg": 10.5,
             "top": 23
           },
           {
@@ -12244,7 +12469,7 @@
             "age": 30,
             "birth_year": 1996,
             "box_source": null,
-            "games": 12,
+            "games": 13,
             "log": [
               {
                 "date": "2026-09-27",
@@ -12341,23 +12566,31 @@
                 "points": 19,
                 "result": "L",
                 "score": "95-101"
+              },
+              {
+                "date": "2026-12-20",
+                "home": false,
+                "opponent": "Virtus Padova",
+                "points": 15,
+                "result": "W",
+                "score": "57-74"
               }
             ],
             "name": "Perin Sebastiano",
             "player_id": "pb_30705",
-            "points": 118,
-            "ppg": 9.8,
+            "points": 133,
+            "ppg": 10.2,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1201&subj=1&season=2027&obj=30705&action=view&eid=5",
             "role": "G",
-            "roster_points": 118,
-            "roster_ppg": 9.8,
+            "roster_points": 133,
+            "roster_ppg": 10.2,
             "top": 19
           },
           {
             "age": 25,
             "birth_year": 2001,
             "box_source": null,
-            "games": 10,
+            "games": 11,
             "log": [
               {
                 "date": "2026-09-27",
@@ -12438,23 +12671,31 @@
                 "points": 4,
                 "result": "L",
                 "score": "95-101"
+              },
+              {
+                "date": "2026-12-20",
+                "home": false,
+                "opponent": "Virtus Padova",
+                "points": 8,
+                "result": "W",
+                "score": "57-74"
               }
             ],
             "name": "Sackey Samuel Tweneboa",
             "player_id": "pb_98506",
-            "points": 66,
-            "ppg": 6.6,
+            "points": 74,
+            "ppg": 6.7,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1201&subj=1&season=2027&obj=98506&action=view&eid=5",
             "role": "C",
-            "roster_points": 66,
-            "roster_ppg": 6.6,
+            "roster_points": 74,
+            "roster_ppg": 6.7,
             "top": 15
           },
           {
             "age": 28,
             "birth_year": 1998,
             "box_source": null,
-            "games": 12,
+            "games": 13,
             "log": [
               {
                 "date": "2026-09-27",
@@ -12551,23 +12792,31 @@
                 "points": 8,
                 "result": "L",
                 "score": "95-101"
+              },
+              {
+                "date": "2026-12-20",
+                "home": false,
+                "opponent": "Virtus Padova",
+                "points": 11,
+                "result": "W",
+                "score": "57-74"
               }
             ],
             "name": "Sanad Sami",
             "player_id": "pb_81909",
-            "points": 99,
-            "ppg": 8.2,
+            "points": 110,
+            "ppg": 8.5,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1201&subj=1&season=2027&obj=81909&action=view&eid=5",
             "role": "AF",
-            "roster_points": 99,
-            "roster_ppg": 8.3,
+            "roster_points": 110,
+            "roster_ppg": 8.5,
             "top": 15
           },
           {
             "age": 20,
             "birth_year": 2006,
             "box_source": null,
-            "games": 11,
+            "games": 12,
             "log": [
               {
                 "date": "2026-09-27",
@@ -12656,23 +12905,31 @@
                 "points": 9,
                 "result": "L",
                 "score": "95-101"
+              },
+              {
+                "date": "2026-12-20",
+                "home": false,
+                "opponent": "Virtus Padova",
+                "points": 10,
+                "result": "W",
+                "score": "57-74"
               }
             ],
             "name": "Sara Pietro",
             "player_id": "pb_150225",
-            "points": 69,
-            "ppg": 6.3,
+            "points": 79,
+            "ppg": 6.6,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1201&subj=1&season=2027&obj=150225&action=view&eid=5",
             "role": "PM",
-            "roster_points": 69,
-            "roster_ppg": 6.3,
+            "roster_points": 79,
+            "roster_ppg": 6.6,
             "top": 13
           },
           {
             "age": 19,
             "birth_year": 2007,
             "box_source": null,
-            "games": 10,
+            "games": 11,
             "log": [
               {
                 "date": "2026-09-27",
@@ -12753,16 +13010,24 @@
                 "points": 15,
                 "result": "L",
                 "score": "95-101"
+              },
+              {
+                "date": "2026-12-20",
+                "home": false,
+                "opponent": "Virtus Padova",
+                "points": 5,
+                "result": "W",
+                "score": "57-74"
               }
             ],
             "name": "Sertic Daniel",
             "player_id": "pb_191113",
-            "points": 63,
-            "ppg": 6.3,
+            "points": 68,
+            "ppg": 6.2,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1201&subj=1&season=2027&obj=191113&action=view&eid=5",
             "role": "AF",
-            "roster_points": 63,
-            "roster_ppg": 6.3,
+            "roster_points": 68,
+            "roster_ppg": 6.2,
             "top": 15
           },
           {
@@ -12905,20 +13170,20 @@
       },
       "falconB": {
         "box_source": null,
-        "checked_at": "2026-12-21T10:04:29.859901+00:00",
+        "checked_at": "2026-12-21T22:27:26.131139+01:00",
         "club": "Falconstar Monfalcone",
         "club_name": "Falconstar Monfalcone",
         "competition_id": "serieb_interr_2026_27",
         "competition_name": "Serie B Interregionale",
-        "generated_at": "2026-12-20T20:04:54.945664+01:00",
-        "last_success": "2026-12-20T20:04:54.945664+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-21T22:27:28.126475+01:00",
+        "last_success": "2026-12-21T22:27:28.126475+01:00",
+        "reason": null,
         "roster": [
           {
             "age": 29,
             "birth_year": 1997,
             "box_source": null,
-            "games": 12,
+            "games": 13,
             "log": [
               {
                 "date": "2026-09-27",
@@ -13015,16 +13280,24 @@
                 "points": 10,
                 "result": "W",
                 "score": "63-76"
+              },
+              {
+                "date": "2026-12-20",
+                "home": true,
+                "opponent": "Montebelluna Basket",
+                "points": 13,
+                "result": "W",
+                "score": "90-71"
               }
             ],
             "name": "Bacchin Marco",
             "player_id": "pb_50789",
-            "points": 165,
-            "ppg": 13.8,
+            "points": 178,
+            "ppg": 13.7,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=535&subj=1&season=2027&obj=50789&action=view&eid=5",
             "role": "PM",
-            "roster_points": 165,
-            "roster_ppg": 13.8,
+            "roster_points": 178,
+            "roster_ppg": 13.7,
             "top": 27
           },
           {
@@ -13047,7 +13320,7 @@
             "age": 24,
             "birth_year": 2002,
             "box_source": null,
-            "games": 12,
+            "games": 13,
             "log": [
               {
                 "date": "2026-09-27",
@@ -13144,16 +13417,24 @@
                 "points": 16,
                 "result": "W",
                 "score": "63-76"
+              },
+              {
+                "date": "2026-12-20",
+                "home": true,
+                "opponent": "Montebelluna Basket",
+                "points": 8,
+                "result": "W",
+                "score": "90-71"
               }
             ],
             "name": "Biancotto Leonardo",
             "player_id": "pb_64141",
-            "points": 110,
-            "ppg": 9.2,
+            "points": 118,
+            "ppg": 9.1,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=535&subj=1&season=2027&obj=64141&action=view&eid=5",
             "role": "PM",
-            "roster_points": 110,
-            "roster_ppg": 9.2,
+            "roster_points": 118,
+            "roster_ppg": 9.1,
             "top": 16
           },
           {
@@ -13265,7 +13546,7 @@
             "age": 20,
             "birth_year": 2006,
             "box_source": null,
-            "games": 10,
+            "games": 11,
             "log": [
               {
                 "date": "2026-09-27",
@@ -13346,23 +13627,31 @@
                 "points": 0,
                 "result": "W",
                 "score": "63-64"
+              },
+              {
+                "date": "2026-12-20",
+                "home": true,
+                "opponent": "Montebelluna Basket",
+                "points": 2,
+                "result": "W",
+                "score": "90-71"
               }
             ],
             "name": "Clapiz Giacomo",
             "player_id": "pb_149691",
-            "points": 10,
-            "ppg": 1.0,
+            "points": 12,
+            "ppg": 1.1,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=535&subj=1&season=2027&obj=149691&action=view&eid=5",
             "role": "AP",
-            "roster_points": 10,
-            "roster_ppg": 1.0,
+            "roster_points": 12,
+            "roster_ppg": 1.1,
             "top": 6
           },
           {
             "age": 26,
             "birth_year": 2000,
             "box_source": null,
-            "games": 12,
+            "games": 13,
             "log": [
               {
                 "date": "2026-09-27",
@@ -13459,23 +13748,31 @@
                 "points": 10,
                 "result": "W",
                 "score": "63-76"
+              },
+              {
+                "date": "2026-12-20",
+                "home": true,
+                "opponent": "Montebelluna Basket",
+                "points": 19,
+                "result": "W",
+                "score": "90-71"
               }
             ],
             "name": "Gallo Federico",
             "player_id": "pb_95525",
-            "points": 88,
-            "ppg": 7.3,
+            "points": 107,
+            "ppg": 8.2,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=535&subj=1&season=2027&obj=95525&action=view&eid=5",
             "role": "PM",
-            "roster_points": 88,
-            "roster_ppg": 7.3,
-            "top": 14
+            "roster_points": 107,
+            "roster_ppg": 8.2,
+            "top": 19
           },
           {
             "age": 21,
             "birth_year": 2005,
             "box_source": null,
-            "games": 11,
+            "games": 12,
             "log": [
               {
                 "date": "2026-09-27",
@@ -13564,16 +13861,24 @@
                 "points": 14,
                 "result": "W",
                 "score": "63-76"
+              },
+              {
+                "date": "2026-12-20",
+                "home": true,
+                "opponent": "Montebelluna Basket",
+                "points": 15,
+                "result": "W",
+                "score": "90-71"
               }
             ],
             "name": "Gustin Erik",
             "player_id": "pb_203667",
-            "points": 96,
-            "ppg": 8.7,
+            "points": 111,
+            "ppg": 9.2,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=535&subj=1&season=2027&obj=203667&action=view&eid=5",
             "role": "AP",
-            "roster_points": 96,
-            "roster_ppg": 8.7,
+            "roster_points": 111,
+            "roster_ppg": 9.3,
             "top": 18
           },
           {
@@ -13612,7 +13917,7 @@
             "age": 18,
             "birth_year": 2008,
             "box_source": null,
-            "games": 1,
+            "games": 2,
             "log": [
               {
                 "date": "2026-11-29",
@@ -13621,6 +13926,14 @@
                 "points": 0,
                 "result": "W",
                 "score": "87-73"
+              },
+              {
+                "date": "2026-12-20",
+                "home": true,
+                "opponent": "Montebelluna Basket",
+                "points": 0,
+                "result": "W",
+                "score": "90-71"
               }
             ],
             "name": "Mazza Matteo",
@@ -13637,7 +13950,7 @@
             "age": 23,
             "birth_year": 2003,
             "box_source": null,
-            "games": 12,
+            "games": 13,
             "log": [
               {
                 "date": "2026-09-27",
@@ -13734,23 +14047,31 @@
                 "points": 11,
                 "result": "W",
                 "score": "63-76"
+              },
+              {
+                "date": "2026-12-20",
+                "home": true,
+                "opponent": "Montebelluna Basket",
+                "points": 16,
+                "result": "W",
+                "score": "90-71"
               }
             ],
             "name": "Romanin Giorgio",
             "player_id": "pb_114662",
-            "points": 89,
-            "ppg": 7.4,
+            "points": 105,
+            "ppg": 8.1,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=535&subj=1&season=2027&obj=114662&action=view&eid=5",
             "role": "PM",
-            "roster_points": 89,
-            "roster_ppg": 7.4,
+            "roster_points": 105,
+            "roster_ppg": 8.1,
             "top": 16
           },
           {
             "age": 19,
             "birth_year": 2007,
             "box_source": null,
-            "games": 10,
+            "games": 11,
             "log": [
               {
                 "date": "2026-09-27",
@@ -13831,16 +14152,24 @@
                 "points": 0,
                 "result": "W",
                 "score": "63-76"
+              },
+              {
+                "date": "2026-12-20",
+                "home": true,
+                "opponent": "Montebelluna Basket",
+                "points": 3,
+                "result": "W",
+                "score": "90-71"
               }
             ],
             "name": "Romanin Umberto",
             "player_id": "pb_165460",
-            "points": 12,
-            "ppg": 1.2,
+            "points": 15,
+            "ppg": 1.4,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=535&subj=1&season=2027&obj=165460&action=view&eid=5",
             "role": "PM",
-            "roster_points": 12,
-            "roster_ppg": 1.2,
+            "roster_points": 15,
+            "roster_ppg": 1.4,
             "top": 6
           },
           {
@@ -13888,7 +14217,7 @@
             "age": 19,
             "birth_year": 2007,
             "box_source": null,
-            "games": 8,
+            "games": 9,
             "log": [
               {
                 "date": "2026-09-27",
@@ -13953,23 +14282,31 @@
                 "points": 0,
                 "result": "W",
                 "score": "63-76"
+              },
+              {
+                "date": "2026-12-20",
+                "home": true,
+                "opponent": "Montebelluna Basket",
+                "points": 0,
+                "result": "W",
+                "score": "90-71"
               }
             ],
             "name": "Scialpi Alessandro",
             "player_id": "pb_157199",
             "points": 4,
-            "ppg": 0.5,
+            "ppg": 0.4,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=535&subj=1&season=2027&obj=157199&action=view&eid=5",
             "role": "C",
             "roster_points": 4,
-            "roster_ppg": 0.5,
+            "roster_ppg": 0.4,
             "top": 4
           },
           {
             "age": 33,
             "birth_year": 1993,
             "box_source": null,
-            "games": 12,
+            "games": 13,
             "log": [
               {
                 "date": "2026-09-27",
@@ -14066,16 +14403,24 @@
                 "points": 10,
                 "result": "W",
                 "score": "63-76"
+              },
+              {
+                "date": "2026-12-20",
+                "home": true,
+                "opponent": "Montebelluna Basket",
+                "points": 2,
+                "result": "W",
+                "score": "90-71"
               }
             ],
             "name": "Skerbec Tim",
             "player_id": "pb_99945",
-            "points": 129,
-            "ppg": 10.8,
+            "points": 131,
+            "ppg": 10.1,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=535&subj=1&season=2027&obj=99945&action=view&eid=5",
             "role": "AF",
-            "roster_points": 129,
-            "roster_ppg": 10.8,
+            "roster_points": 131,
+            "roster_ppg": 10.1,
             "top": 17
           },
           {
@@ -14123,7 +14468,7 @@
             "age": 25,
             "birth_year": 2001,
             "box_source": null,
-            "games": 12,
+            "games": 13,
             "log": [
               {
                 "date": "2026-09-27",
@@ -14220,16 +14565,24 @@
                 "points": 5,
                 "result": "W",
                 "score": "63-76"
+              },
+              {
+                "date": "2026-12-20",
+                "home": true,
+                "opponent": "Montebelluna Basket",
+                "points": 12,
+                "result": "W",
+                "score": "90-71"
               }
             ],
             "name": "Vidrini Sasha Nicholas",
             "player_id": "pb_77628",
-            "points": 55,
-            "ppg": 4.6,
+            "points": 67,
+            "ppg": 5.2,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=535&subj=1&season=2027&obj=77628&action=view&eid=5",
             "role": "G",
-            "roster_points": 55,
-            "roster_ppg": 4.6,
+            "roster_points": 67,
+            "roster_ppg": 5.2,
             "top": 13
           }
         ],
@@ -14242,14 +14595,14 @@
       },
       "falconU19G": {
         "box_source": null,
-        "checked_at": "2026-12-21T10:04:19.529241+00:00",
+        "checked_at": "2026-12-21T22:26:32.298710+01:00",
         "club": "Falconstar Monfalcone",
         "club_name": "Falconstar Monfalcone",
         "competition_id": "fvg_u19g_2026_27_g1",
         "competition_name": "U19 Gold (FVG)",
-        "generated_at": "2026-12-20T20:04:01.190802+01:00",
-        "last_success": "2026-12-20T20:04:01.190802+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U19G&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U19G&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-21T22:26:34.112023+01:00",
+        "last_success": "2026-12-21T22:26:34.112023+01:00",
+        "reason": null,
         "roster": [
           {
             "age": null,
@@ -15499,14 +15852,14 @@
       },
       "falconU19S": {
         "box_source": null,
-        "checked_at": "2026-12-21T10:04:21.588121+00:00",
+        "checked_at": "2026-12-21T22:26:45.198862+01:00",
         "club": "Falconstar Monfalcone",
         "club_name": "Falconstar Monfalcone sq.B",
         "competition_id": "fvg_u19s_2026_27_gots",
         "competition_name": "U19 Silver (GO/TS/UD)",
-        "generated_at": "2026-12-20T20:04:13.839990+01:00",
-        "last_success": "2026-12-20T20:04:13.839990+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lp=TS&lc=U19&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lp=TS&lc=U19&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-21T22:26:46.885013+01:00",
+        "last_success": "2026-12-21T22:26:46.885013+01:00",
+        "reason": null,
         "roster": [
           {
             "age": null,
@@ -16333,13 +16686,13 @@
       },
       "gradiscaU15G": {
         "box_source": null,
-        "checked_at": "2026-12-21T10:04:23.659869+00:00",
+        "checked_at": "2026-12-21T22:26:58.851646+01:00",
         "club": "Basket Gradisca",
         "competition_id": "fvg_u15g_2026_27",
         "competition_name": "U15 Gold (FVG)",
         "generated_at": null,
         "last_success": null,
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U15G&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U15G&season=2027&mod=tm&lg=1)",
+        "reason": "competizione non ancora pubblicata su PlayBasket",
         "roster": [],
         "season_id": "2026_27",
         "source": "PLAYBASKET",
@@ -16350,14 +16703,14 @@
       },
       "isonzoCF": {
         "box_source": null,
-        "checked_at": "2026-12-21T10:04:27.796179+00:00",
+        "checked_at": "2026-12-21T22:27:12.922229+01:00",
         "club": "Nuova Basket Isonzo",
         "club_name": "Nuova Basket Isonzo",
         "competition_id": "fvg_cfem_2026_27",
         "competition_name": "Serie C Femminile (FVG)",
-        "generated_at": "2026-12-20T20:04:41.693256+01:00",
-        "last_success": "2026-12-20T20:04:41.693256+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=F&lr=FR&lc=C%2FF&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=F&lr=FR&lc=C%2FF&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-21T22:27:14.561815+01:00",
+        "last_success": "2026-12-21T22:27:14.561815+01:00",
+        "reason": null,
         "roster": [
           {
             "age": 25,
@@ -16808,20 +17161,20 @@
       },
       "isonzoDR2": {
         "box_source": null,
-        "checked_at": "2026-12-21T10:04:25.730699+00:00",
+        "checked_at": "2026-12-21T22:26:59.540117+01:00",
         "club": "Nuova Basket Isonzo",
         "club_name": "Nuova Basket Isonzo",
         "competition_id": "fvg_pm_2026_27_gots",
         "competition_name": "Divisione Regionale 2 (GO/TS)",
-        "generated_at": "2026-12-20T20:04:28.408253+01:00",
-        "last_success": "2026-12-20T20:04:28.408253+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=DR2&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=DR2&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-21T22:27:01.136590+01:00",
+        "last_success": "2026-12-21T22:27:01.136590+01:00",
+        "reason": null,
         "roster": [
           {
             "age": null,
             "birth_year": null,
             "box_source": null,
-            "games": 2,
+            "games": 3,
             "log": [
               {
                 "date": "2026-11-06",
@@ -16838,23 +17191,31 @@
                 "points": 8,
                 "result": "W",
                 "score": "59-65"
+              },
+              {
+                "date": "2026-12-18",
+                "home": true,
+                "opponent": "Pallacanestro Bisiaca",
+                "points": 5,
+                "result": "L",
+                "score": "55-72"
               }
             ],
             "name": "Bean Luca",
             "player_id": "pb_188801",
-            "points": 11,
-            "ppg": 5.5,
+            "points": 16,
+            "ppg": 5.3,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=188801&action=view&eid=5",
             "role": null,
-            "roster_points": 11,
-            "roster_ppg": 5.5,
+            "roster_points": 16,
+            "roster_ppg": 5.3,
             "top": 8
           },
           {
             "age": 31,
             "birth_year": 1995,
             "box_source": null,
-            "games": 4,
+            "games": 5,
             "log": [
               {
                 "date": "2026-10-30",
@@ -16887,16 +17248,24 @@
                 "points": 4,
                 "result": "W",
                 "score": "59-65"
+              },
+              {
+                "date": "2026-12-18",
+                "home": true,
+                "opponent": "Pallacanestro Bisiaca",
+                "points": 2,
+                "result": "L",
+                "score": "55-72"
               }
             ],
             "name": "Beltrame Alessio",
             "player_id": "pb_16110",
-            "points": 21,
-            "ppg": 5.2,
+            "points": 23,
+            "ppg": 4.6,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=16110&action=view&eid=5",
             "role": "PM",
-            "roster_points": 21,
-            "roster_ppg": 5.3,
+            "roster_points": 23,
+            "roster_ppg": 4.6,
             "top": 7
           },
           {
@@ -16952,7 +17321,7 @@
             "age": 19,
             "birth_year": 2007,
             "box_source": null,
-            "games": 4,
+            "games": 5,
             "log": [
               {
                 "date": "2026-10-30",
@@ -16985,16 +17354,24 @@
                 "points": 5,
                 "result": "W",
                 "score": "59-65"
+              },
+              {
+                "date": "2026-12-18",
+                "home": true,
+                "opponent": "Pallacanestro Bisiaca",
+                "points": 0,
+                "result": "L",
+                "score": "55-72"
               }
             ],
             "name": "Boldrin Samuele",
             "player_id": "pb_205854",
             "points": 35,
-            "ppg": 8.8,
+            "ppg": 7.0,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=205854&action=view&eid=5",
             "role": "AP",
             "roster_points": 35,
-            "roster_ppg": 8.8,
+            "roster_ppg": 7.0,
             "top": 16
           },
           {
@@ -17017,7 +17394,7 @@
             "age": null,
             "birth_year": null,
             "box_source": null,
-            "games": 2,
+            "games": 3,
             "log": [
               {
                 "date": "2026-10-30",
@@ -17034,17 +17411,25 @@
                 "points": 4,
                 "result": "L",
                 "score": "67-75"
+              },
+              {
+                "date": "2026-12-18",
+                "home": true,
+                "opponent": "Pallacanestro Bisiaca",
+                "points": 5,
+                "result": "L",
+                "score": "55-72"
               }
             ],
             "name": "Crocamo Maximilian",
             "player_id": "pb_231369",
-            "points": 8,
-            "ppg": 4.0,
+            "points": 13,
+            "ppg": 4.3,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=231369&action=view&eid=5",
             "role": null,
-            "roster_points": 8,
-            "roster_ppg": 4.0,
-            "top": 4
+            "roster_points": 13,
+            "roster_ppg": 4.3,
+            "top": 5
           },
           {
             "age": null,
@@ -17099,7 +17484,7 @@
             "age": 20,
             "birth_year": 2006,
             "box_source": null,
-            "games": 3,
+            "games": 4,
             "log": [
               {
                 "date": "2026-10-30",
@@ -17124,12 +17509,20 @@
                 "points": 0,
                 "result": "W",
                 "score": "59-65"
+              },
+              {
+                "date": "2026-12-18",
+                "home": true,
+                "opponent": "Pallacanestro Bisiaca",
+                "points": 0,
+                "result": "L",
+                "score": "55-72"
               }
             ],
             "name": "Miniussi Marco",
             "player_id": "pb_166334",
             "points": 1,
-            "ppg": 0.3,
+            "ppg": 0.2,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=166334&action=view&eid=5",
             "role": "AP",
             "roster_points": 1,
@@ -17140,7 +17533,7 @@
             "age": null,
             "birth_year": null,
             "box_source": null,
-            "games": 4,
+            "games": 5,
             "log": [
               {
                 "date": "2026-10-30",
@@ -17173,23 +17566,31 @@
                 "points": 6,
                 "result": "W",
                 "score": "59-65"
+              },
+              {
+                "date": "2026-12-18",
+                "home": true,
+                "opponent": "Pallacanestro Bisiaca",
+                "points": 8,
+                "result": "L",
+                "score": "55-72"
               }
             ],
             "name": "Mura Riccardo",
             "player_id": "pb_181828",
-            "points": 14,
-            "ppg": 3.5,
+            "points": 22,
+            "ppg": 4.4,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=181828&action=view&eid=5",
             "role": null,
-            "roster_points": 14,
-            "roster_ppg": 3.5,
-            "top": 6
+            "roster_points": 22,
+            "roster_ppg": 4.4,
+            "top": 8
           },
           {
             "age": 34,
             "birth_year": 1992,
             "box_source": null,
-            "games": 3,
+            "games": 4,
             "log": [
               {
                 "date": "2026-10-30",
@@ -17214,23 +17615,31 @@
                 "points": 14,
                 "result": "L",
                 "score": "67-75"
+              },
+              {
+                "date": "2026-12-18",
+                "home": true,
+                "opponent": "Pallacanestro Bisiaca",
+                "points": 6,
+                "result": "L",
+                "score": "55-72"
               }
             ],
             "name": "Pesci Alex",
             "player_id": "pb_96205",
-            "points": 62,
-            "ppg": 20.7,
+            "points": 68,
+            "ppg": 17.0,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=96205&action=view&eid=5",
             "role": "AF",
-            "roster_points": 62,
-            "roster_ppg": 20.7,
+            "roster_points": 68,
+            "roster_ppg": 17.0,
             "top": 29
           },
           {
             "age": 23,
             "birth_year": 2003,
             "box_source": null,
-            "games": 2,
+            "games": 3,
             "log": [
               {
                 "date": "2026-12-04",
@@ -17247,23 +17656,31 @@
                 "points": 18,
                 "result": "W",
                 "score": "59-65"
+              },
+              {
+                "date": "2026-12-18",
+                "home": true,
+                "opponent": "Pallacanestro Bisiaca",
+                "points": 8,
+                "result": "L",
+                "score": "55-72"
               }
             ],
             "name": "Petriccione Mattia",
             "player_id": "pb_166994",
-            "points": 29,
-            "ppg": 14.5,
+            "points": 37,
+            "ppg": 12.3,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=166994&action=view&eid=5",
             "role": "G",
-            "roster_points": 29,
-            "roster_ppg": 14.5,
+            "roster_points": 37,
+            "roster_ppg": 12.3,
             "top": 18
           },
           {
             "age": 43,
             "birth_year": 1983,
             "box_source": null,
-            "games": 3,
+            "games": 4,
             "log": [
               {
                 "date": "2026-10-30",
@@ -17288,23 +17705,31 @@
                 "points": 4,
                 "result": "L",
                 "score": "67-75"
+              },
+              {
+                "date": "2026-12-18",
+                "home": true,
+                "opponent": "Pallacanestro Bisiaca",
+                "points": 6,
+                "result": "L",
+                "score": "55-72"
               }
             ],
             "name": "Pieri Gabriele",
             "player_id": "pb_16034",
-            "points": 15,
-            "ppg": 5.0,
+            "points": 21,
+            "ppg": 5.2,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=16034&action=view&eid=5",
             "role": "C",
-            "roster_points": 15,
-            "roster_ppg": 5.0,
+            "roster_points": 21,
+            "roster_ppg": 5.3,
             "top": 9
           },
           {
             "age": null,
             "birth_year": null,
             "box_source": null,
-            "games": 4,
+            "games": 5,
             "log": [
               {
                 "date": "2026-10-30",
@@ -17337,17 +17762,25 @@
                 "points": 3,
                 "result": "W",
                 "score": "59-65"
+              },
+              {
+                "date": "2026-12-18",
+                "home": true,
+                "opponent": "Pallacanestro Bisiaca",
+                "points": 5,
+                "result": "L",
+                "score": "55-72"
               }
             ],
             "name": "Pirro' Matteo",
             "player_id": "pb_205927",
-            "points": 4,
-            "ppg": 1.0,
+            "points": 9,
+            "ppg": 1.8,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=205927&action=view&eid=5",
             "role": null,
-            "roster_points": 4,
-            "roster_ppg": 1.0,
-            "top": 3
+            "roster_points": 9,
+            "roster_ppg": 1.8,
+            "top": 5
           },
           {
             "age": null,
@@ -17386,7 +17819,7 @@
             "age": 31,
             "birth_year": 1995,
             "box_source": null,
-            "games": 4,
+            "games": 5,
             "log": [
               {
                 "date": "2026-10-30",
@@ -17419,23 +17852,31 @@
                 "points": 9,
                 "result": "W",
                 "score": "59-65"
+              },
+              {
+                "date": "2026-12-18",
+                "home": true,
+                "opponent": "Pallacanestro Bisiaca",
+                "points": 9,
+                "result": "L",
+                "score": "55-72"
               }
             ],
             "name": "Vecchiet Gabriele",
             "player_id": "pb_96201",
-            "points": 22,
-            "ppg": 5.5,
+            "points": 31,
+            "ppg": 6.2,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=96201&action=view&eid=5",
             "role": "PM",
-            "roster_points": 22,
-            "roster_ppg": 5.5,
+            "roster_points": 31,
+            "roster_ppg": 6.2,
             "top": 9
           },
           {
             "age": 35,
             "birth_year": 1991,
             "box_source": null,
-            "games": 1,
+            "games": 2,
             "log": [
               {
                 "date": "2026-11-06",
@@ -17444,16 +17885,24 @@
                 "points": 12,
                 "result": "W",
                 "score": "66-55"
+              },
+              {
+                "date": "2026-12-18",
+                "home": true,
+                "opponent": "Pallacanestro Bisiaca",
+                "points": 1,
+                "result": "L",
+                "score": "55-72"
               }
             ],
             "name": "Zorzet Giulio",
             "player_id": "pb_120415",
-            "points": 12,
-            "ppg": 12.0,
+            "points": 13,
+            "ppg": 6.5,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=120415&action=view&eid=5",
             "role": "G",
-            "roster_points": 12,
-            "roster_ppg": 12.0,
+            "roster_points": 13,
+            "roster_ppg": 6.5,
             "top": 12
           }
         ],
@@ -17466,14 +17915,14 @@
       },
       "trieste": {
         "box_source": "LEGA_BASKET",
-        "checked_at": "2026-12-21T10:04:15.282128+00:00",
+        "checked_at": "2026-12-21T22:22:29.129649+01:00",
         "club": "Pallacanestro Trieste",
         "club_name": "Pall2004 Trieste",
         "competition_id": "basket_a1_2026_27",
         "competition_name": "Serie A",
-        "generated_at": "2026-12-20T20:00:09.734631+01:00",
-        "last_success": "2026-12-20T20:00:09.734631+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-21T22:22:31.308040+01:00",
+        "last_success": "2026-12-21T22:22:31.308040+01:00",
+        "reason": "rosa letta parziale su PlayBasket (13 di 23 atleti): mantenuti i dati gia' acquisiti",
         "roster": [
           {
             "age": null,
@@ -17813,8 +18262,8 @@
                 "plus_minus": -8,
                 "points": 17,
                 "rebounds": 7,
-                "result": null,
-                "score": null,
+                "result": "L",
+                "score": "107-103",
                 "steals": 0,
                 "three": "0/0",
                 "turnovers": 0,
@@ -17827,8 +18276,8 @@
             "ppg": 7.3,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=202517&action=view&eid=5",
             "role": "C",
-            "roster_points": 63,
-            "roster_ppg": 6.3,
+            "roster_points": 80,
+            "roster_ppg": 7.3,
             "top": 17
           },
           {
@@ -18192,8 +18641,8 @@
                 "plus_minus": 2,
                 "points": 6,
                 "rebounds": 2,
-                "result": null,
-                "score": null,
+                "result": "L",
+                "score": "107-103",
                 "steals": 0,
                 "three": "2/3",
                 "turnovers": 0,
@@ -18206,8 +18655,8 @@
             "ppg": 8.1,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=29104&action=view&eid=5",
             "role": "C",
-            "roster_points": 91,
-            "roster_ppg": 8.3,
+            "roster_points": 97,
+            "roster_ppg": 8.1,
             "top": 13
           },
           {
@@ -18370,8 +18819,8 @@
                 "plus_minus": -5,
                 "points": 2,
                 "rebounds": 0,
-                "result": null,
-                "score": null,
+                "result": "L",
+                "score": "107-103",
                 "steals": 0,
                 "three": "0/0",
                 "turnovers": 0,
@@ -18384,8 +18833,8 @@
             "ppg": 0.6,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=87052&action=view&eid=5",
             "role": "G",
-            "roster_points": 2,
-            "roster_ppg": 0.3,
+            "roster_points": 4,
+            "roster_ppg": 0.6,
             "top": 2
           },
           {
@@ -19093,8 +19542,8 @@
                 "plus_minus": 3,
                 "points": 9,
                 "rebounds": 3,
-                "result": null,
-                "score": null,
+                "result": "L",
+                "score": "107-103",
                 "steals": 0,
                 "three": "1/3",
                 "turnovers": 1,
@@ -19107,8 +19556,8 @@
             "ppg": 7.7,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=67836&action=view&eid=5",
             "role": "AP",
-            "roster_points": 83,
-            "roster_ppg": 7.5,
+            "roster_points": 92,
+            "roster_ppg": 7.7,
             "top": 16
           },
           {
@@ -19558,8 +20007,8 @@
                 "plus_minus": -19,
                 "points": 2,
                 "rebounds": 2,
-                "result": null,
-                "score": null,
+                "result": "L",
+                "score": "107-103",
                 "steals": 1,
                 "three": "0/4",
                 "turnovers": 2,
@@ -19572,8 +20021,8 @@
             "ppg": 15.2,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=190590&action=view&eid=5",
             "role": "PM",
-            "roster_points": 180,
-            "roster_ppg": 16.4,
+            "roster_points": 182,
+            "roster_ppg": 15.2,
             "top": 24
           },
           {
@@ -19891,8 +20340,8 @@
                 "plus_minus": -5,
                 "points": 20,
                 "rebounds": 10,
-                "result": null,
-                "score": null,
+                "result": "L",
+                "score": "107-103",
                 "steals": 2,
                 "three": "4/7",
                 "turnovers": 0,
@@ -19905,8 +20354,8 @@
             "ppg": 18.3,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=229065&action=view&eid=5",
             "role": "G",
-            "roster_points": 200,
-            "roster_ppg": 18.2,
+            "roster_points": 220,
+            "roster_ppg": 18.3,
             "top": 35
           },
           {
@@ -20270,8 +20719,8 @@
                 "plus_minus": 4,
                 "points": 14,
                 "rebounds": 3,
-                "result": null,
-                "score": null,
+                "result": "L",
+                "score": "107-103",
                 "steals": 1,
                 "three": "2/3",
                 "turnovers": 0,
@@ -20284,8 +20733,8 @@
             "ppg": 13.2,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=190510&action=view&eid=5",
             "role": "G",
-            "roster_points": 144,
-            "roster_ppg": 13.1,
+            "roster_points": 158,
+            "roster_ppg": 13.2,
             "top": 23
           },
           {
@@ -20557,8 +21006,8 @@
                 "plus_minus": -1,
                 "points": 0,
                 "rebounds": 0,
-                "result": null,
-                "score": null,
+                "result": "L",
+                "score": "107-103",
                 "steals": 0,
                 "three": "0/0",
                 "turnovers": 0,
@@ -20572,7 +21021,7 @@
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=144543&action=view&eid=5",
             "role": "PM",
             "roster_points": 4,
-            "roster_ppg": 0.6,
+            "roster_ppg": 0.5,
             "top": 4
           },
           {
@@ -20850,8 +21299,8 @@
                 "plus_minus": -2,
                 "points": 22,
                 "rebounds": 1,
-                "result": null,
-                "score": null,
+                "result": "L",
+                "score": "107-103",
                 "steals": 1,
                 "three": "1/4",
                 "turnovers": 4,
@@ -20864,8 +21313,8 @@
             "ppg": 16.8,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=174215&action=view&eid=5",
             "role": "PM",
-            "roster_points": 179,
-            "roster_ppg": 16.3,
+            "roster_points": 201,
+            "roster_ppg": 16.8,
             "top": 27
           },
           {
@@ -21143,8 +21592,8 @@
                 "plus_minus": 11,
                 "points": 11,
                 "rebounds": 0,
-                "result": null,
-                "score": null,
+                "result": "L",
+                "score": "107-103",
                 "steals": 1,
                 "three": "1/2",
                 "turnovers": 1,
@@ -21157,8 +21606,8 @@
             "ppg": 6.5,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=14353&action=view&eid=5",
             "role": "PM",
-            "roster_points": 67,
-            "roster_ppg": 6.1,
+            "roster_points": 78,
+            "roster_ppg": 6.5,
             "top": 11
           },
           {
@@ -21211,14 +21660,14 @@
       },
       "udine": {
         "box_source": "LEGA_BASKET",
-        "checked_at": "2026-12-21T10:04:15.284101+00:00",
+        "checked_at": "2026-12-21T22:22:29.132249+01:00",
         "club": "APU Udine",
         "club_name": "Pallacanestro Udinese",
         "competition_id": "basket_a1_2026_27",
         "competition_name": "Serie A",
-        "generated_at": "2026-12-20T20:00:35.628396+01:00",
-        "last_success": "2026-12-20T20:00:35.628396+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-21T22:22:56.986903+01:00",
+        "last_success": "2026-12-21T22:22:56.986903+01:00",
+        "reason": "rosa letta parziale su PlayBasket (17 di 26 atleti): mantenuti i dati gia' acquisiti",
         "roster": [
           {
             "age": 36,
@@ -26829,7 +27278,7 @@
     "new_matches": 0,
     "pages_completed": 182,
     "pages_requested": 182,
-    "players_games": 970,
+    "players_games": 1011,
     "players_roster": 156,
     "players_stale": 0,
     "players_teams": 11,
