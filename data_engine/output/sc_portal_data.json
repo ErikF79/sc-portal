@@ -1,55 +1,6 @@
 {
   "engine_version": "0.7 Full Season",
-  "errors": [
-    {
-      "competition_id": "basket_a1_2026_27",
-      "message": "Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1",
-      "phase": "players",
-      "url": "https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1"
-    },
-    {
-      "competition_id": "basket_a2_2026_27",
-      "message": "Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=L2&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=L2&season=2027&mod=tm&lg=1",
-      "phase": "players",
-      "url": "https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=L2&season=2027&mod=tm&lg=1"
-    },
-    {
-      "competition_id": "fvg_u19g_2026_27_g1",
-      "message": "Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U19G&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U19G&season=2027&mod=tm&lg=1",
-      "phase": "players",
-      "url": "https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U19G&season=2027&mod=tm&lg=1"
-    },
-    {
-      "competition_id": "fvg_u19s_2026_27_gots",
-      "message": "Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lp=TS&lc=U19&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lp=TS&lc=U19&season=2027&mod=tm&lg=1",
-      "phase": "players",
-      "url": "https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lp=TS&lc=U19&season=2027&mod=tm&lg=1"
-    },
-    {
-      "competition_id": "fvg_u15g_2026_27",
-      "message": "Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U15G&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U15G&season=2027&mod=tm&lg=1",
-      "phase": "players",
-      "url": "https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U15G&season=2027&mod=tm&lg=1"
-    },
-    {
-      "competition_id": "fvg_pm_2026_27_gots",
-      "message": "Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=DR2&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=DR2&season=2027&mod=tm&lg=1",
-      "phase": "players",
-      "url": "https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=DR2&season=2027&mod=tm&lg=1"
-    },
-    {
-      "competition_id": "fvg_cfem_2026_27",
-      "message": "Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=F&lr=FR&lc=C%2FF&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=F&lr=FR&lc=C%2FF&season=2027&mod=tm&lg=1",
-      "phase": "players",
-      "url": "https://www.playbasket.it/friuli/league.php?lt=2&lf=F&lr=FR&lc=C%2FF&season=2027&mod=tm&lg=1"
-    },
-    {
-      "competition_id": "serieb_interr_2026_27",
-      "message": "Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2",
-      "phase": "players",
-      "url": "https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2"
-    }
-  ],
+  "errors": [],
   "generated_at": "2026-12-22T09:51:20.756081+00:00",
   "matches": [
     {
@@ -7454,11 +7405,11 @@
   ],
   "parser": "regex",
   "players": {
-    "generated_at": "2026-12-22T09:51:03.843229+00:00",
+    "generated_at": "2026-12-22T20:41:57.664305+01:00",
     "teams": {
       "carpediemBaskin": {
         "box_source": null,
-        "checked_at": "2026-12-22T09:51:20.755830+00:00",
+        "checked_at": "2026-12-22T20:47:26.898907+01:00",
         "club": "CarpeDiem Baskin",
         "competition_id": "baskin_carpediem_2026_27",
         "competition_name": "Baskin CarpeDiem",
@@ -7476,14 +7427,14 @@
       "cividale": {
         "box_source": "LNP",
         "box_source_url": "https://www.legapallacanestro.com/serie-a2/ueb-gesteco-cividale",
-        "checked_at": "2026-12-22T09:51:06.076619+00:00",
+        "checked_at": "2026-12-22T20:42:58.254512+01:00",
         "club": "Gesteco Cividale",
         "club_name": "UEB Cividale",
         "competition_id": "basket_a2_2026_27",
         "competition_name": "Serie A2",
-        "generated_at": "2026-12-21T22:23:26.702220+01:00",
-        "last_success": "2026-12-21T22:23:26.702220+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=L2&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=L2&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-22T20:43:00.091968+01:00",
+        "last_success": "2026-12-22T20:43:00.091968+01:00",
+        "reason": null,
         "roster": [
           {
             "age": 35,
@@ -11882,14 +11833,14 @@
       },
       "dinamo": {
         "box_source": null,
-        "checked_at": "2026-12-22T09:51:18.657362+00:00",
+        "checked_at": "2026-12-22T20:47:01.829278+01:00",
         "club": "Dinamo Gorizia",
         "club_name": "Dinamo Gorizia",
         "competition_id": "serieb_interr_2026_27",
         "competition_name": "Serie B Interregionale",
-        "generated_at": "2026-12-21T22:27:40.053806+01:00",
-        "last_success": "2026-12-21T22:27:40.053806+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-22T20:47:15.680722+01:00",
+        "last_success": "2026-12-22T20:47:15.680722+01:00",
+        "reason": null,
         "roster": [
           {
             "age": null,
@@ -13219,14 +13170,14 @@
       },
       "falconB": {
         "box_source": null,
-        "checked_at": "2026-12-22T09:51:18.656955+00:00",
+        "checked_at": "2026-12-22T20:47:01.827077+01:00",
         "club": "Falconstar Monfalcone",
         "club_name": "Falconstar Monfalcone",
         "competition_id": "serieb_interr_2026_27",
         "competition_name": "Serie B Interregionale",
-        "generated_at": "2026-12-21T22:27:28.126475+01:00",
-        "last_success": "2026-12-21T22:27:28.126475+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-22T20:47:03.824285+01:00",
+        "last_success": "2026-12-22T20:47:03.824285+01:00",
+        "reason": null,
         "roster": [
           {
             "age": 29,
@@ -14644,14 +14595,14 @@
       },
       "falconU19G": {
         "box_source": null,
-        "checked_at": "2026-12-22T09:51:08.179336+00:00",
+        "checked_at": "2026-12-22T20:46:08.070558+01:00",
         "club": "Falconstar Monfalcone",
         "club_name": "Falconstar Monfalcone",
         "competition_id": "fvg_u19g_2026_27_g1",
         "competition_name": "U19 Gold (FVG)",
-        "generated_at": "2026-12-21T22:26:34.112023+01:00",
-        "last_success": "2026-12-21T22:26:34.112023+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U19G&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U19G&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-22T20:46:09.950938+01:00",
+        "last_success": "2026-12-22T20:46:09.950938+01:00",
+        "reason": null,
         "roster": [
           {
             "age": null,
@@ -15901,14 +15852,14 @@
       },
       "falconU19S": {
         "box_source": null,
-        "checked_at": "2026-12-22T09:51:10.268455+00:00",
+        "checked_at": "2026-12-22T20:46:21.005033+01:00",
         "club": "Falconstar Monfalcone",
         "club_name": "Falconstar Monfalcone sq.B",
         "competition_id": "fvg_u19s_2026_27_gots",
         "competition_name": "U19 Silver (GO/TS/UD)",
-        "generated_at": "2026-12-21T22:26:46.885013+01:00",
-        "last_success": "2026-12-21T22:26:46.885013+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lp=TS&lc=U19&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lp=TS&lc=U19&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-22T20:46:22.588980+01:00",
+        "last_success": "2026-12-22T20:46:22.588980+01:00",
+        "reason": null,
         "roster": [
           {
             "age": null,
@@ -16735,13 +16686,13 @@
       },
       "gradiscaU15G": {
         "box_source": null,
-        "checked_at": "2026-12-22T09:51:12.359749+00:00",
+        "checked_at": "2026-12-22T20:46:34.183070+01:00",
         "club": "Basket Gradisca",
         "competition_id": "fvg_u15g_2026_27",
         "competition_name": "U15 Gold (FVG)",
         "generated_at": null,
         "last_success": null,
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U15G&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U15G&season=2027&mod=tm&lg=1)",
+        "reason": "competizione non ancora pubblicata su PlayBasket",
         "roster": [],
         "season_id": "2026_27",
         "source": "PLAYBASKET",
@@ -16752,14 +16703,14 @@
       },
       "isonzoCF": {
         "box_source": null,
-        "checked_at": "2026-12-22T09:51:16.552391+00:00",
+        "checked_at": "2026-12-22T20:46:48.274950+01:00",
         "club": "Nuova Basket Isonzo",
         "club_name": "Nuova Basket Isonzo",
         "competition_id": "fvg_cfem_2026_27",
         "competition_name": "Serie C Femminile (FVG)",
-        "generated_at": "2026-12-21T22:27:14.561815+01:00",
-        "last_success": "2026-12-21T22:27:14.561815+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=F&lr=FR&lc=C%2FF&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=F&lr=FR&lc=C%2FF&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-22T20:46:49.817635+01:00",
+        "last_success": "2026-12-22T20:46:49.817635+01:00",
+        "reason": null,
         "roster": [
           {
             "age": 25,
@@ -17210,14 +17161,14 @@
       },
       "isonzoDR2": {
         "box_source": null,
-        "checked_at": "2026-12-22T09:51:14.467272+00:00",
+        "checked_at": "2026-12-22T20:46:34.860950+01:00",
         "club": "Nuova Basket Isonzo",
         "club_name": "Nuova Basket Isonzo",
         "competition_id": "fvg_pm_2026_27_gots",
         "competition_name": "Divisione Regionale 2 (GO/TS)",
-        "generated_at": "2026-12-21T22:27:01.136590+01:00",
-        "last_success": "2026-12-21T22:27:01.136590+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=DR2&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=DR2&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-22T20:46:36.397605+01:00",
+        "last_success": "2026-12-22T20:46:36.397605+01:00",
+        "reason": null,
         "roster": [
           {
             "age": null,
@@ -17964,14 +17915,14 @@
       },
       "trieste": {
         "box_source": "LEGA_BASKET",
-        "checked_at": "2026-12-22T09:51:03.844314+00:00",
+        "checked_at": "2026-12-22T20:41:57.668495+01:00",
         "club": "Pallacanestro Trieste",
         "club_name": "Pall2004 Trieste",
         "competition_id": "basket_a1_2026_27",
         "competition_name": "Serie A",
-        "generated_at": "2026-12-21T22:22:31.308040+01:00",
-        "last_success": "2026-12-21T22:22:31.308040+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-22T20:41:59.871829+01:00",
+        "last_success": "2026-12-22T20:41:59.871829+01:00",
+        "reason": "rosa letta parziale su PlayBasket (13 di 23 atleti): mantenuti i dati gia' acquisiti",
         "roster": [
           {
             "age": null,
@@ -21709,14 +21660,14 @@
       },
       "udine": {
         "box_source": "LEGA_BASKET",
-        "checked_at": "2026-12-22T09:51:03.845285+00:00",
+        "checked_at": "2026-12-22T20:41:57.672030+01:00",
         "club": "APU Udine",
         "club_name": "Pallacanestro Udinese",
         "competition_id": "basket_a1_2026_27",
         "competition_name": "Serie A",
-        "generated_at": "2026-12-21T22:22:56.986903+01:00",
-        "last_success": "2026-12-21T22:22:56.986903+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-22T20:42:31.252796+01:00",
+        "last_success": "2026-12-22T20:42:31.252796+01:00",
+        "reason": "rosa letta parziale su PlayBasket (17 di 26 atleti): mantenuti i dati gia' acquisiti",
         "roster": [
           {
             "age": 36,
