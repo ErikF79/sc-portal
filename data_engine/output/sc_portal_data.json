@@ -3,49 +3,223 @@
   "errors": [
     {
       "competition_id": "basket_a1_2026_27",
-      "message": "Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=190590&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=190590&action=view&eid=5&mod=st",
       "phase": "players",
-      "url": "https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1"
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=190590&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "basket_a1_2026_27",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=229065&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=229065&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=229065&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "basket_a1_2026_27",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=190510&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=190510&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=190510&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "basket_a1_2026_27",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=144543&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=144543&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=517&subj=1&season=2027&obj=144543&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "basket_a1_2026_27",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=4240&subj=1&season=2027&obj=214030&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=4240&subj=1&season=2027&obj=214030&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=4240&subj=1&season=2027&obj=214030&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "basket_a1_2026_27",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=4240&subj=1&season=2027&obj=234878&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=4240&subj=1&season=2027&obj=234878&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=4240&subj=1&season=2027&obj=234878&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "basket_a1_2026_27",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=4240&subj=1&season=2027&obj=67717&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=4240&subj=1&season=2027&obj=67717&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=4240&subj=1&season=2027&obj=67717&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "basket_a1_2026_27",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=4240&subj=1&season=2027&obj=228712&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=4240&subj=1&season=2027&obj=228712&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=4240&subj=1&season=2027&obj=228712&action=view&eid=5&mod=st"
     },
     {
       "competition_id": "basket_a2_2026_27",
-      "message": "Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=L2&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=L2&season=2027&mod=tm&lg=1",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=12808&subj=1&season=2027&obj=41824&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=12808&subj=1&season=2027&obj=41824&action=view&eid=5&mod=st",
       "phase": "players",
-      "url": "https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=L2&season=2027&mod=tm&lg=1"
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=12808&subj=1&season=2027&obj=41824&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "basket_a2_2026_27",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=12808&subj=1&season=2027&obj=85914&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=12808&subj=1&season=2027&obj=85914&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=12808&subj=1&season=2027&obj=85914&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "basket_a2_2026_27",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=12808&subj=1&season=2027&obj=114678&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=12808&subj=1&season=2027&obj=114678&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=12808&subj=1&season=2027&obj=114678&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "basket_a2_2026_27",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=12808&subj=1&season=2027&obj=209755&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=12808&subj=1&season=2027&obj=209755&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=12808&subj=1&season=2027&obj=209755&action=view&eid=5&mod=st"
     },
     {
       "competition_id": "fvg_u19g_2026_27_g1",
-      "message": "Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U19G&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U19G&season=2027&mod=tm&lg=1",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=1172&subj=1&season=2027&obj=190329&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=1172&subj=1&season=2027&obj=190329&action=view&eid=5&mod=st",
       "phase": "players",
-      "url": "https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U19G&season=2027&mod=tm&lg=1"
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1172&subj=1&season=2027&obj=190329&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "fvg_u19g_2026_27_g1",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=1172&subj=1&season=2027&obj=209098&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=1172&subj=1&season=2027&obj=209098&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1172&subj=1&season=2027&obj=209098&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "fvg_u19g_2026_27_g1",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=1172&subj=1&season=2027&obj=157203&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=1172&subj=1&season=2027&obj=157203&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1172&subj=1&season=2027&obj=157203&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "fvg_u19g_2026_27_g1",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=1172&subj=1&season=2027&obj=189157&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=1172&subj=1&season=2027&obj=189157&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1172&subj=1&season=2027&obj=189157&action=view&eid=5&mod=st"
     },
     {
       "competition_id": "fvg_u19s_2026_27_gots",
-      "message": "Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lp=TS&lc=U19&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lp=TS&lc=U19&season=2027&mod=tm&lg=1",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=8528&subj=1&season=2027&obj=232059&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=8528&subj=1&season=2027&obj=232059&action=view&eid=5&mod=st",
       "phase": "players",
-      "url": "https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lp=TS&lc=U19&season=2027&mod=tm&lg=1"
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=8528&subj=1&season=2027&obj=232059&action=view&eid=5&mod=st"
     },
     {
-      "competition_id": "fvg_u15g_2026_27",
-      "message": "Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U15G&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U15G&season=2027&mod=tm&lg=1",
+      "competition_id": "fvg_u19s_2026_27_gots",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=8528&subj=1&season=2027&obj=190331&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=8528&subj=1&season=2027&obj=190331&action=view&eid=5&mod=st",
       "phase": "players",
-      "url": "https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U15G&season=2027&mod=tm&lg=1"
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=8528&subj=1&season=2027&obj=190331&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "fvg_u19s_2026_27_gots",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=8528&subj=1&season=2027&obj=190336&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=8528&subj=1&season=2027&obj=190336&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=8528&subj=1&season=2027&obj=190336&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "fvg_u19s_2026_27_gots",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=8528&subj=1&season=2027&obj=189166&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=8528&subj=1&season=2027&obj=189166&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=8528&subj=1&season=2027&obj=189166&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "fvg_u19s_2026_27_gots",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=8528&subj=1&season=2027&obj=189158&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=8528&subj=1&season=2027&obj=189158&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=8528&subj=1&season=2027&obj=189158&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "fvg_u19s_2026_27_gots",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=8528&subj=1&season=2027&obj=198371&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=8528&subj=1&season=2027&obj=198371&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=8528&subj=1&season=2027&obj=198371&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "fvg_u19s_2026_27_gots",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=8528&subj=1&season=2027&obj=215295&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=8528&subj=1&season=2027&obj=215295&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=8528&subj=1&season=2027&obj=215295&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "fvg_u19s_2026_27_gots",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=8528&subj=1&season=2027&obj=157200&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=8528&subj=1&season=2027&obj=157200&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=8528&subj=1&season=2027&obj=157200&action=view&eid=5&mod=st"
     },
     {
       "competition_id": "fvg_pm_2026_27_gots",
-      "message": "Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=DR2&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=DR2&season=2027&mod=tm&lg=1",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=188802&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=188802&action=view&eid=5&mod=st",
       "phase": "players",
-      "url": "https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=DR2&season=2027&mod=tm&lg=1"
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=188802&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "fvg_pm_2026_27_gots",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=166334&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=166334&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=166334&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "fvg_pm_2026_27_gots",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=181828&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=181828&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=181828&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "fvg_pm_2026_27_gots",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=96205&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=96205&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=96205&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "fvg_pm_2026_27_gots",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=120415&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=120415&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=1198&subj=1&season=2027&obj=120415&action=view&eid=5&mod=st"
     },
     {
       "competition_id": "fvg_cfem_2026_27",
-      "message": "Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=F&lr=FR&lc=C%2FF&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=F&lr=FR&lc=C%2FF&season=2027&mod=tm&lg=1",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=16103&subj=1&season=2027&obj=87997&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=16103&subj=1&season=2027&obj=87997&action=view&eid=5&mod=st",
       "phase": "players",
-      "url": "https://www.playbasket.it/friuli/league.php?lt=2&lf=F&lr=FR&lc=C%2FF&season=2027&mod=tm&lg=1"
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=16103&subj=1&season=2027&obj=87997&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "fvg_cfem_2026_27",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=16103&subj=1&season=2027&obj=185236&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=16103&subj=1&season=2027&obj=185236&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=16103&subj=1&season=2027&obj=185236&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "fvg_cfem_2026_27",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=16103&subj=1&season=2027&obj=112079&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=16103&subj=1&season=2027&obj=112079&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=16103&subj=1&season=2027&obj=112079&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "fvg_cfem_2026_27",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=16103&subj=1&season=2027&obj=120899&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=16103&subj=1&season=2027&obj=120899&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=16103&subj=1&season=2027&obj=120899&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "fvg_cfem_2026_27",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=16103&subj=1&season=2027&obj=55701&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=16103&subj=1&season=2027&obj=55701&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=16103&subj=1&season=2027&obj=55701&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "fvg_cfem_2026_27",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=16103&subj=1&season=2027&obj=64125&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=16103&subj=1&season=2027&obj=64125&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=16103&subj=1&season=2027&obj=64125&action=view&eid=5&mod=st"
+    },
+    {
+      "competition_id": "fvg_cfem_2026_27",
+      "message": "Impossibile scaricare https://www.playbasket.it/profile.php?exteid=4&extobj=16103&subj=1&season=2027&obj=68463&action=view&eid=5&mod=st: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/profile.php?exteid=4&extobj=16103&subj=1&season=2027&obj=68463&action=view&eid=5&mod=st",
+      "phase": "players",
+      "url": "https://www.playbasket.it/profile.php?exteid=4&extobj=16103&subj=1&season=2027&obj=68463&action=view&eid=5&mod=st"
     },
     {
       "competition_id": "serieb_interr_2026_27",
-      "message": "Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2",
+      "message": "Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2",
       "phase": "players",
       "url": "https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2"
     }
@@ -7454,11 +7628,11 @@
   ],
   "parser": "regex",
   "players": {
-    "generated_at": "2026-12-30T10:18:14.027245+00:00",
+    "generated_at": "2026-12-30T20:00:08.410126+01:00",
     "teams": {
       "carpediemBaskin": {
         "box_source": null,
-        "checked_at": "2026-12-30T10:18:30.667373+00:00",
+        "checked_at": "2026-12-30T20:06:23.918564+01:00",
         "club": "CarpeDiem Baskin",
         "competition_id": "baskin_carpediem_2026_27",
         "competition_name": "Baskin CarpeDiem",
@@ -7476,14 +7650,14 @@
       "cividale": {
         "box_source": "LNP",
         "box_source_url": "https://www.legapallacanestro.com/serie-a2/ueb-gesteco-cividale",
-        "checked_at": "2026-12-30T10:18:16.217767+00:00",
+        "checked_at": "2026-12-30T20:01:20.260758+01:00",
         "club": "Gesteco Cividale",
         "club_name": "UEB Cividale",
         "competition_id": "basket_a2_2026_27",
         "competition_name": "Serie A2",
-        "generated_at": "2026-12-29T08:41:00.962155+01:00",
-        "last_success": "2026-12-29T08:41:00.962155+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=L2&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=L2&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-30T20:01:22.278742+01:00",
+        "last_success": "2026-12-30T20:01:22.278742+01:00",
+        "reason": null,
         "roster": [
           {
             "age": 35,
@@ -10442,7 +10616,7 @@
                 "minutes": 26,
                 "oer": "0.78",
                 "off_rebounds": 2,
-                "opponent": "Flats Service Fortitudo Bologna",
+                "opponent": "Fortitudo Bologna",
                 "points": 9,
                 "rebounds": 6,
                 "result": "L",
@@ -12107,14 +12281,14 @@
       },
       "dinamo": {
         "box_source": null,
-        "checked_at": "2026-12-30T10:18:28.597958+00:00",
+        "checked_at": "2026-12-30T20:06:21.639389+01:00",
         "club": "Dinamo Gorizia",
         "club_name": "Dinamo Gorizia",
         "competition_id": "serieb_interr_2026_27",
         "competition_name": "Serie B Interregionale",
         "generated_at": "2026-12-29T08:46:46.644597+01:00",
         "last_success": "2026-12-29T08:46:46.644597+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
         "roster": [
           {
             "age": null,
@@ -13444,14 +13618,14 @@
       },
       "falconB": {
         "box_source": null,
-        "checked_at": "2026-12-30T10:18:28.597295+00:00",
+        "checked_at": "2026-12-30T20:06:21.635735+01:00",
         "club": "Falconstar Monfalcone",
         "club_name": "Falconstar Monfalcone",
         "competition_id": "serieb_interr_2026_27",
         "competition_name": "Serie B Interregionale",
         "generated_at": "2026-12-29T08:46:19.314118+01:00",
         "last_success": "2026-12-29T08:46:19.314118+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2: 429 Client Error: Too Many Requests for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=B%2FMR&season=2027&mod=tm&lg=2); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
         "roster": [
           {
             "age": 29,
@@ -14869,14 +15043,14 @@
       },
       "falconU19G": {
         "box_source": null,
-        "checked_at": "2026-12-30T10:18:18.288737+00:00",
+        "checked_at": "2026-12-30T20:04:45.437336+01:00",
         "club": "Falconstar Monfalcone",
         "club_name": "Falconstar Monfalcone",
         "competition_id": "fvg_u19g_2026_27_g1",
         "competition_name": "U19 Gold (FVG)",
-        "generated_at": "2026-12-29T08:44:33.947150+01:00",
-        "last_success": "2026-12-29T08:44:33.947150+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U19G&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U19G&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-30T20:04:46.996894+01:00",
+        "last_success": "2026-12-30T20:04:46.996894+01:00",
+        "reason": null,
         "roster": [
           {
             "age": null,
@@ -16222,14 +16396,14 @@
       },
       "falconU19S": {
         "box_source": null,
-        "checked_at": "2026-12-30T10:18:20.353583+00:00",
+        "checked_at": "2026-12-30T20:05:05.346254+01:00",
         "club": "Falconstar Monfalcone",
         "club_name": "Falconstar Monfalcone sq.B",
         "competition_id": "fvg_u19s_2026_27_gots",
         "competition_name": "U19 Silver (GO/TS/UD)",
-        "generated_at": "2026-12-29T08:44:54.907560+01:00",
-        "last_success": "2026-12-29T08:44:54.907560+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lp=TS&lc=U19&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lp=TS&lc=U19&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-30T20:05:06.877804+01:00",
+        "last_success": "2026-12-30T20:05:06.877804+01:00",
+        "reason": null,
         "roster": [
           {
             "age": null,
@@ -17144,13 +17318,13 @@
       },
       "gradiscaU15G": {
         "box_source": null,
-        "checked_at": "2026-12-30T10:18:22.416651+00:00",
+        "checked_at": "2026-12-30T20:05:32.033653+01:00",
         "club": "Basket Gradisca",
         "competition_id": "fvg_u15g_2026_27",
         "competition_name": "U15 Gold (FVG)",
         "generated_at": null,
         "last_success": null,
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U15G&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=U15G&season=2027&mod=tm&lg=1)",
+        "reason": "competizione non ancora pubblicata su PlayBasket",
         "roster": [],
         "season_id": "2026_27",
         "source": "PLAYBASKET",
@@ -17161,14 +17335,14 @@
       },
       "isonzoCF": {
         "box_source": null,
-        "checked_at": "2026-12-30T10:18:26.536429+00:00",
+        "checked_at": "2026-12-30T20:05:55.184029+01:00",
         "club": "Nuova Basket Isonzo",
         "club_name": "Nuova Basket Isonzo",
         "competition_id": "fvg_cfem_2026_27",
         "competition_name": "Serie C Femminile (FVG)",
-        "generated_at": "2026-12-29T08:45:52.112276+01:00",
-        "last_success": "2026-12-29T08:45:52.112276+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=F&lr=FR&lc=C%2FF&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=F&lr=FR&lc=C%2FF&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-30T20:05:56.700583+01:00",
+        "last_success": "2026-12-30T20:05:56.700583+01:00",
+        "reason": null,
         "roster": [
           {
             "age": 25,
@@ -17619,14 +17793,14 @@
       },
       "isonzoDR2": {
         "box_source": null,
-        "checked_at": "2026-12-30T10:18:24.479004+00:00",
+        "checked_at": "2026-12-30T20:05:32.805628+01:00",
         "club": "Nuova Basket Isonzo",
         "club_name": "Nuova Basket Isonzo",
         "competition_id": "fvg_pm_2026_27_gots",
         "competition_name": "Divisione Regionale 2 (GO/TS)",
-        "generated_at": "2026-12-29T08:45:25.633630+01:00",
-        "last_success": "2026-12-29T08:45:25.633630+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=DR2&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/friuli/league.php?lt=2&lf=M&lr=FR&lc=DR2&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-30T20:05:34.493538+01:00",
+        "last_success": "2026-12-30T20:05:34.493538+01:00",
+        "reason": null,
         "roster": [
           {
             "age": null,
@@ -18373,14 +18547,14 @@
       },
       "trieste": {
         "box_source": "LEGA_BASKET",
-        "checked_at": "2026-12-30T10:18:14.029263+00:00",
+        "checked_at": "2026-12-30T20:00:08.412537+01:00",
         "club": "Pallacanestro Trieste",
         "club_name": "Pall2004 Trieste",
         "competition_id": "basket_a1_2026_27",
         "competition_name": "Serie A",
-        "generated_at": "2026-12-29T08:39:41.091655+01:00",
-        "last_success": "2026-12-29T08:39:41.091655+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-30T20:00:10.643948+01:00",
+        "last_success": "2026-12-30T20:00:10.643948+01:00",
+        "reason": "rosa letta parziale su PlayBasket (13 di 23 atleti): mantenuti i dati gia' acquisiti",
         "roster": [
           {
             "age": null,
@@ -21937,12 +22111,12 @@
                 "minutes": 27,
                 "number": 4,
                 "off_rebounds": 0,
-                "opponent": "Dolomiti Energia Trentino",
+                "opponent": "Aquila Trento",
                 "plus_minus": -8,
                 "points": 15,
                 "rebounds": 2,
-                "result": null,
-                "score": null,
+                "result": "W",
+                "score": "85-78",
                 "steals": 0,
                 "three": "2/5",
                 "turnovers": 6,
@@ -22325,14 +22499,14 @@
       },
       "udine": {
         "box_source": "LEGA_BASKET",
-        "checked_at": "2026-12-30T10:18:14.031199+00:00",
+        "checked_at": "2026-12-30T20:00:08.414904+01:00",
         "club": "APU Udine",
         "club_name": "Pallacanestro Udinese",
         "competition_id": "basket_a1_2026_27",
         "competition_name": "Serie A",
-        "generated_at": "2026-12-29T08:40:17.491369+01:00",
-        "last_success": "2026-12-29T08:40:17.491369+01:00",
-        "reason": "fonte non raggiungibile (Impossibile scaricare https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1: 403 Client Error: Forbidden for url: https://www.playbasket.it/league.php?lt=1&lf=M&lr=LA&lp=RM&lc=LB&season=2027&mod=tm&lg=1); dati dell'ultimo aggiornamento riuscito; dati recenti conservati",
+        "generated_at": "2026-12-30T20:00:45.727197+01:00",
+        "last_success": "2026-12-30T20:00:45.727197+01:00",
+        "reason": "rosa letta parziale su PlayBasket (17 di 26 atleti): mantenuti i dati gia' acquisiti",
         "roster": [
           {
             "age": 36,
@@ -22711,7 +22885,7 @@
             "age": 18,
             "birth_year": 2008,
             "box_source": "LEGA_BASKET",
-            "games": 2,
+            "games": 3,
             "log": [
               {
                 "assists": 1,
@@ -22735,6 +22909,29 @@
                 "three": "0/3",
                 "turnovers": 4,
                 "value": 7
+              },
+              {
+                "assists": 2,
+                "blocks": 0,
+                "date": "2026-11-28",
+                "def_rebounds": 5,
+                "fg": "1/4",
+                "fouls_drawn": 2,
+                "ft": "0/0",
+                "home": false,
+                "minutes": 30,
+                "number": 18,
+                "off_rebounds": 0,
+                "opponent": "Acqua S.Bernardo Cantù",
+                "plus_minus": -5,
+                "points": 8,
+                "rebounds": 5,
+                "result": null,
+                "score": null,
+                "steals": 2,
+                "three": "2/6",
+                "turnovers": 0,
+                "value": 10
               },
               {
                 "assists": 1,
@@ -22762,8 +22959,8 @@
             ],
             "name": "Bjedov Mak",
             "player_id": "pb_201122",
-            "points": 27,
-            "ppg": 13.5,
+            "points": 35,
+            "ppg": 11.7,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=4240&subj=1&season=2027&obj=201122&mod=hs&action=view&eid=5",
             "role": "AP",
             "roster_points": null,
@@ -23871,7 +24068,7 @@
             "age": 18,
             "birth_year": 2008,
             "box_source": "LEGA_BASKET",
-            "games": 2,
+            "games": 3,
             "log": [
               {
                 "assists": 3,
@@ -23895,6 +24092,29 @@
                 "three": "3/13",
                 "turnovers": 0,
                 "value": 1
+              },
+              {
+                "assists": 3,
+                "blocks": 0,
+                "date": "2026-11-28",
+                "def_rebounds": 5,
+                "fg": "5/7",
+                "fouls_drawn": 4,
+                "ft": "3/3",
+                "home": false,
+                "minutes": 31,
+                "number": 4,
+                "off_rebounds": 1,
+                "opponent": "Acqua S.Bernardo Cantù",
+                "plus_minus": -14,
+                "points": 19,
+                "rebounds": 6,
+                "result": null,
+                "score": null,
+                "steals": 1,
+                "three": "2/9",
+                "turnovers": 2,
+                "value": 19
               },
               {
                 "assists": 2,
@@ -23922,19 +24142,19 @@
             ],
             "name": "Giannino Alessandro",
             "player_id": "pb_156993",
-            "points": 23,
-            "ppg": 11.5,
+            "points": 42,
+            "ppg": 14.0,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=4240&subj=1&season=2027&obj=156993&mod=hs&action=view&eid=5",
             "role": "PM",
             "roster_points": null,
             "roster_ppg": null,
-            "top": 13
+            "top": 19
           },
           {
             "age": 19,
             "birth_year": 2007,
             "box_source": "LEGA_BASKET",
-            "games": 3,
+            "games": 4,
             "log": [
               {
                 "assists": 3,
@@ -23958,6 +24178,29 @@
                 "three": "1/5",
                 "turnovers": 4,
                 "value": 27
+              },
+              {
+                "assists": 0,
+                "blocks": 0,
+                "date": "2026-11-28",
+                "def_rebounds": 0,
+                "fg": "0/0",
+                "fouls_drawn": 0,
+                "ft": "0/0",
+                "home": false,
+                "minutes": 1,
+                "number": 30,
+                "off_rebounds": 0,
+                "opponent": "Acqua S.Bernardo Cantù",
+                "plus_minus": 0,
+                "points": 0,
+                "rebounds": 0,
+                "result": null,
+                "score": null,
+                "steals": 0,
+                "three": "0/1",
+                "turnovers": 0,
+                "value": -2
               },
               {
                 "assists": 1,
@@ -24009,7 +24252,7 @@
             "name": "Grassi Mattia",
             "player_id": "pb_175649",
             "points": 19,
-            "ppg": 6.3,
+            "ppg": 4.8,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=4240&subj=1&season=2027&obj=175649&action=view&eid=5",
             "role": "AP",
             "roster_points": 0,
@@ -25627,7 +25870,7 @@
             "age": 18,
             "birth_year": 2008,
             "box_source": "LEGA_BASKET",
-            "games": 5,
+            "games": 6,
             "log": [
               {
                 "assists": 2,
@@ -25699,6 +25942,29 @@
                 "value": 21
               },
               {
+                "assists": 5,
+                "blocks": 1,
+                "date": "2026-11-28",
+                "def_rebounds": 7,
+                "fg": "2/8",
+                "fouls_drawn": 4,
+                "ft": "6/6",
+                "home": false,
+                "minutes": 33,
+                "number": 1,
+                "off_rebounds": 1,
+                "opponent": "Acqua S.Bernardo Cantù",
+                "plus_minus": -6,
+                "points": 10,
+                "rebounds": 8,
+                "result": null,
+                "score": null,
+                "steals": 4,
+                "three": "0/7",
+                "turnovers": 1,
+                "value": 15
+              },
+              {
                 "assists": 10,
                 "blocks": 0,
                 "date": "2026-11-29",
@@ -25747,8 +26013,8 @@
             ],
             "name": "Stjepanovic Igor",
             "player_id": "pb_203387",
-            "points": 52,
-            "ppg": 10.4,
+            "points": 62,
+            "ppg": 10.3,
             "profile_url": "https://www.playbasket.it/profile.php?exteid=4&extobj=4240&subj=1&season=2027&obj=203387&action=view&eid=5",
             "role": "AP",
             "roster_points": 2,
@@ -28081,7 +28347,7 @@
     "new_matches": 0,
     "pages_completed": 182,
     "pages_requested": 182,
-    "players_games": 1058,
+    "players_games": 1062,
     "players_roster": 156,
     "players_stale": 0,
     "players_teams": 11,
